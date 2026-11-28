@@ -4,8 +4,8 @@ import '../base_exception.dart';
 class LocationStreamerException
     extends BaseException<LocationStreamerExceptionType> {
   const LocationStreamerException(
-      {@required String message,
-      @required LocationStreamerExceptionType exceptionType})
+      {required String message,
+      required LocationStreamerExceptionType exceptionType})
       : super(exceptionType: exceptionType, message: message);
 
   const LocationStreamerException.dataAccessFailed()

@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class OnboardState extends Equatable {
   const OnboardState();
@@ -14,7 +14,7 @@ class CurrentOnboardState extends OnboardState {
   final currentIndex;
 
   CurrentOnboardState({
-    @required this.currentIndex,
+    required this.currentIndex,
   });
 
   @override
@@ -34,7 +34,7 @@ class GotoLoginOnboardState extends OnboardState {
 class ErrorState extends OnboardState {
   final errorMsg;
 
-  ErrorState({@required this.errorMsg});
+  ErrorState({required this.errorMsg});
 
   @override
   List<Object> get props => [errorMsg];

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/rendering.dart';
 import 'package:table_rsv/presentation/widgets/common/commons.dart';
 import 'package:table_rsv/presentation/widgets/main_center_data/floor_details_pages/table_right_widgets/table_widget.dart';

@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter_erp/apps/flutter_mates/ui/frienddetails/friend_details_page.dart';
 import 'package:flutter_erp/apps/flutter_mates/ui/friends/friend.dart';

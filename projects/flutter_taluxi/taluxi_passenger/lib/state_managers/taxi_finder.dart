@@ -14,7 +14,7 @@ class TaxiFinder {
   TaxiFinder({RealTimeLocation realTimeLocation})
       : _realTimeLocation = realTimeLocation;
 
-  Future<void> initialize({@required String currentUserId}) async {
+  Future<void> initialize({required String currentUserId}) async {
     await _realTimeLocation.initialize(
         currentUserId: currentUserId, isDriverApp: false);
   }

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
@@ -15,11 +15,11 @@ class RecentAddressItemList extends StatelessWidget {
 
   RecentAddressItemList({
     Key key,
-    @required this.addressTitle,
+    required this.addressTitle,
     this.address = "",
-    @required this.myIcon,
-    @required this.myIconColor,
-    @required this.myBackgrounColor,
+    required this.myIcon,
+    required this.myIconColor,
+    required this.myBackgrounColor,
     this.isLastIndex = false,
     this.isShowEditIcon = false,
     this.myOnEditIconTap,

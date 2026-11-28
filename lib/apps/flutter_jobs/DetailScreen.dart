@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_jobs/utils/Colors.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter_erp/apps/flutter_jobs/Job.dart';

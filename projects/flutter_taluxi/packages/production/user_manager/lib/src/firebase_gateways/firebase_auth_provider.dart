@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:firebase_auth/firebase_auth.dart' as firebase_auth;
 import 'package:flutter_facebook_auth/flutter_facebook_auth.dart';
 import '../exceptions/user_data_access_exception.dart';
@@ -106,8 +106,8 @@ class FirebaseAuthProvider
 
   @override
   Future<void> signInWithEmailAndPassword({
-    @required String email,
-    @required String password,
+    required String email,
+    required String password,
   }) async {
     try {
       _switchState(AuthState.authenticating);
@@ -128,10 +128,10 @@ class FirebaseAuthProvider
 
   @override
   Future<void> registerUser({
-    @required String firstName,
-    @required String lastName,
-    @required String email,
-    @required String password,
+    required String firstName,
+    required String lastName,
+    required String email,
+    required String password,
   }) async {
     try {
       _switchState(AuthState.registering);

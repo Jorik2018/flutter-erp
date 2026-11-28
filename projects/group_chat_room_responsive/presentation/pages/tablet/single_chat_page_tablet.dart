@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:bubble/bubble.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:group_chat_room_responsive/presentation/bloc/communication/communication_cubit.dart';
 import 'package:group_chat_room_responsive/presentation/pages/widget/message_layout.dart';

@@ -6,7 +6,7 @@ import 'Markets.dart';
 import 'Settings.dart';
 import '../Theme/fab_bottom_app_bar.dart';
 import '../Util/SharedPreferencesHelper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Dashboard extends StatefulWidget {
   @override

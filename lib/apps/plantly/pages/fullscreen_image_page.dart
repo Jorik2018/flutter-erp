@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'zoomable_image_page.dart';
 
 class FullscreenImagePage extends StatelessWidget {

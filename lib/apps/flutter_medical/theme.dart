@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 Map<int, Color> customPrimarySwatch = {
   50: Color(0XFFE8F0FB),

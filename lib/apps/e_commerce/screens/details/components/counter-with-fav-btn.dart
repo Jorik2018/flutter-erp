@@ -1,5 +1,5 @@
 import 'package:flutter_erp/apps/e_commerce/screens/details/components/cart-counter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 class CounterWithFavBtn extends StatelessWidget {

@@ -4,7 +4,7 @@ import 'package:flutter_erp/apps/cryptomarket/models/GetCoinsAdd.dart';
 
 import 'Dashboard.dart';
 import '../Util/SharedPreferencesHelper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:dio/dio.dart';
 
 class AddCoin extends StatefulWidget {

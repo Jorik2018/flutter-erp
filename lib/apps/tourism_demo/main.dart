@@ -1,7 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_redux/flutter_redux.dart';
 import 'package:redux/redux.dart';
 import 'package:flutter_erp/apps/tourism_demo/i18n/translations.dart';
@@ -76,7 +75,6 @@ class _TourismAppState extends State<TourismApp>
                 localizationsDelegates: [
                   const TranslationsDelegate(),
                   GlobalMaterialLocalizations.delegate,
-                  GlobalWidgetsLocalizations.delegate,
                 ],
                 locale: appState.appLocale,
                 supportedLocales: widget.store.state.supportedLocales,

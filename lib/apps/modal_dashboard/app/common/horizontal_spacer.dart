@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HorizontalSpacer extends StatelessWidget {
   const HorizontalSpacer({Key? key, this.space = 8}) : super(key: key);

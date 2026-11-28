@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:real_time_location/real_time_location.dart';
 import 'package:taluxi/pages/call_page.dart';
@@ -209,8 +209,8 @@ class _HomePageState extends State<HomePage> {
 class BottomRoundedContainer extends StatelessWidget {
   const BottomRoundedContainer({
     Key key,
-    @required this.deviceSize,
-    @required this.topBorderRadius,
+    required this.deviceSize,
+    required this.topBorderRadius,
   }) : super(key: key);
 
   final Size deviceSize;

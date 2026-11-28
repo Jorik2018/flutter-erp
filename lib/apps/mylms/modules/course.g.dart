@@ -11,7 +11,7 @@ Course _$CourseFromJson(Map<String, dynamic> json) => Course(
   title: json['title'] as String,
   description: json['description'] as String,
   duration: (json['duration'] as num).toInt(),
-  lecturer: app_user.User.fromJson(json['lecturer'] as Map<String, dynamic>),
+  lecturer: User.fromJson(json['lecturer'] as Map<String, dynamic>),
   level: Level.fromJson(json['level'] as Map<String, dynamic>),
   subject: Subject.fromJson(json['subject'] as Map<String, dynamic>),
   thumbnailURL: json['thumbnailURL'] as String?,

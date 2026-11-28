@@ -1,6 +1,6 @@
 import 'package:country_pickers/country.dart';
 import 'package:country_pickers/country_pickers.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_erp/apps/flutter_taxi_booking_driver_app/common/my_colors.dart';
 
@@ -132,7 +132,6 @@ class _CountrySelectionTextFieldState extends State<CountrySelectionTextField> {
       data: Theme.of(context),
       child: CountryPickerDialog(
         titlePadding: EdgeInsets.all(8.0),
-        searchInputDecoration: InputDecoration(hintText: 'Search...'),
         isSearchable: true,
         title: Text('Select your phone code'),
         onValuePicked: (Country country) {

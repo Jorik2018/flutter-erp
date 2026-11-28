@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../../../core/utils/form_fields_validators.dart';
 import '../../../../core/widgets/core_widgts.dart';
@@ -9,7 +9,7 @@ import 'commons_form_widgets.dart';
 class LoginForm extends StatefulWidget {
   final void Function() onSignUpRequest;
 
-  LoginForm({@required this.onSignUpRequest});
+  LoginForm({required this.onSignUpRequest});
 
   @override
   _LoginFormState createState() => _LoginFormState();

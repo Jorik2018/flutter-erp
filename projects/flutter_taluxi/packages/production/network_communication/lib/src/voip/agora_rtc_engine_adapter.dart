@@ -31,10 +31,10 @@ class AgoraRtcEnginAdapter implements VoIPProvider {
         _notificationHandler = NotificationHandler.instance;
 
   AgoraRtcEnginAdapter.forTest({
-    @required RtcEngine realTimeCommunicationEngine,
-    @required RtcEngineEventHandler eventHandler,
-    @required PermissionHandler permissionHandler,
-    @required NotificationHandler notificationHandler,
+    required RtcEngine realTimeCommunicationEngine,
+    required RtcEngineEventHandler eventHandler,
+    required PermissionHandler permissionHandler,
+    required NotificationHandler notificationHandler,
   })  : _rtcEngine = realTimeCommunicationEngine,
         _eventHandler = eventHandler,
         _permissionHandler = permissionHandler,
@@ -123,12 +123,12 @@ class AgoraRtcEnginAdapter implements VoIPProvider {
 
   @override
   Future<void> makeCall({
-    @required String callId,
-    @required String recipientId,
-    @required VoidCallback onCallAccepted,
-    @required void Function(CallLeaveReason) onCallLeft,
-    @required VoidCallback onCallRejected,
-    @required void Function(CallFailureReason) onCallFailed,
+    required String callId,
+    required String recipientId,
+    required VoidCallback onCallAccepted,
+    required void Function(CallLeaveReason) onCallLeft,
+    required VoidCallback onCallRejected,
+    required void Function(CallFailureReason) onCallFailed,
     VoidCallback onCallSuccess,
     Duration responseTimeout = const Duration(seconds: 30),
   }) async {
@@ -185,10 +185,10 @@ class AgoraRtcEnginAdapter implements VoIPProvider {
 
   @override
   Future<void> acceptCall({
-    @required String callId,
-    @required void Function(CallLeaveReason) onCallLeft,
-    @required VoidCallback onCallAccepted,
-    @required void Function(CallFailureReason) onFail,
+    required String callId,
+    required void Function(CallLeaveReason) onCallLeft,
+    required VoidCallback onCallAccepted,
+    required void Function(CallFailureReason) onFail,
   }) async {
     _eventHandler.error = (errorCode) {
       if (errorCode == ErrorCode.InvalidChannelId) {

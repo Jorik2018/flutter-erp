@@ -4,7 +4,7 @@ import 'package:flutter_erp/apps/covid/data.dart';
 import 'package:flutter_erp/apps/covid/widgets/c-app-bar.dart';
 import 'package:flutter_erp/apps/covid/widgets/covid-bar-chart.dart';
 import 'package:flutter_erp/apps/covid/widgets/stats-grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StatsScreen extends StatefulWidget {
   const StatsScreen({Key? key}) : super(key: key);

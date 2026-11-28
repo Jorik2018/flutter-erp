@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_map/plugin_api.dart';
 import 'package:flutter_map_example/pages/scale_layer_plugin_option.dart';
 import 'package:flutter_map_example/widgets/drawer.dart';

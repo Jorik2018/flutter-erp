@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/constants/colors.dart';
 import '../../../../core/utils/form_fields_validators.dart';
@@ -14,7 +14,7 @@ class CustomTextField extends StatelessWidget {
   final Widget prefixIcon;
   final Widget suffixIcon;
   const CustomTextField(
-      {@required this.title,
+      {required this.title,
       this.fieldType,
       this.validator,
       this.maxLength,

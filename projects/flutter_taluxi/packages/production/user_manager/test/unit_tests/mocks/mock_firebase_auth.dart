@@ -42,8 +42,8 @@ class MockFirebaseAuth extends Mock implements FirebaseAuth {
 
   @override
   Future<UserCredential> signInWithEmailAndPassword({
-    @required String email,
-    @required String password,
+    required String email,
+    required String password,
   }) {
     return _fakeSignIn();
   }

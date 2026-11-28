@@ -26,9 +26,9 @@ class StateManager {
   Stream<State> get state => _stateStreamController.stream;
 
   StateManager({
-    @required String currentUserId,
-    @required BuildContext context,
-    @required RealTimeLocation realTimeLocation,
+    required String currentUserId,
+    required BuildContext context,
+    required RealTimeLocation realTimeLocation,
   })  : _currentUserId = currentUserId,
         _context = context,
         _realTimeLocation = realTimeLocation {

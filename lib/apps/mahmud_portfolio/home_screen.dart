@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/mahmud_portfolio/sections/about/about_section.dart';
 import 'package:flutter_erp/apps/mahmud_portfolio/sections/contact/contact_section.dart';
 import 'package:flutter_erp/apps/mahmud_portfolio/sections/feedback/feedback_section.dart';

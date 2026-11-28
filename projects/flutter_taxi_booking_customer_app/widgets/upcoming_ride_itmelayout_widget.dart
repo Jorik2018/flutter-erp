@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
 
@@ -12,12 +12,12 @@ class UpcomingRideItmeLayoutWidget extends StatelessWidget {
 
   UpcomingRideItmeLayoutWidget({
     Key key,
-    @required this.rideName,
-    @required this.rideTime,
-    @required this.droopupAddress,
-    @required this.pickupAddress,
-    @required this.rideImage,
-    @required this.rideAmount,
+    required this.rideName,
+    required this.rideTime,
+    required this.droopupAddress,
+    required this.pickupAddress,
+    required this.rideImage,
+    required this.rideAmount,
   }) : super(key: key);
 
   @override

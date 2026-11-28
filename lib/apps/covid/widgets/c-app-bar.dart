@@ -1,5 +1,5 @@
 import 'package:flutter_erp/apps/covid/config/palette.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /**error:The class 'PreferredSizeWidget' can't be used as a mixin because it's neither a mixin class nor a mixin. */
 class CAppBar extends StatelessWidget implements PreferredSizeWidget {

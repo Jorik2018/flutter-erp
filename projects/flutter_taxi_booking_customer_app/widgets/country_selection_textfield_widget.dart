@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
@@ -18,7 +18,7 @@ class CountrySelectionTextField extends StatefulWidget {
     this.myController,
     this.myFocusNode,
     this.myMargin = const EdgeInsets.all(0),
-    @required this.hintText,
+    required this.hintText,
     this.inputType = TextInputType.number,
     this.inputAction = TextInputAction.done,
     this.onChanged,

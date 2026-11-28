@@ -87,8 +87,8 @@ class OneSignalAdapter implements NotificationHandler {
 
   @override
   Future<void> sendPushNotification({
-    @required String recipientId,
-    @required Notification notification,
+    required String recipientId,
+    required Notification notification,
   }) async {
     final response = await _request.post(
       '/api/v1/notifications',
@@ -105,8 +105,8 @@ class OneSignalAdapter implements NotificationHandler {
 
   @override
   Future<void> sendSilentNotification(
-      {@required String recipientId,
-      @required Map<String, dynamic> data}) async {
+      {required String recipientId,
+      required Map<String, dynamic> data}) async {
     data['senderId'] = _currentUserId;
     final notification = {
       'app_id': oneSignalAppId,

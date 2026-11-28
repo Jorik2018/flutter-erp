@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/tourism_demo/clippers.dart';
 import 'package:flutter_erp/apps/tourism_demo/i18n/translations.dart';
 import 'package:flutter_erp/apps/tourism_demo/networking/server_api.dart';

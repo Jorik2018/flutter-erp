@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/netflix_clone/presentation/widgets/theme/custom_theme.dart';
 
 import 'presentation/screens/splash_screen.dart';

@@ -4,7 +4,7 @@
  * @see user_repository_impl.dart
  */
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/app_user.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/repositories/abstract/user_repository.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/woocommerce/repositories/remote_user_repository.dart';

@@ -2,7 +2,7 @@
 //import 'package:country_pickers/country_pickers.dart';
 import 'package:country_pickers/country.dart';
 import 'package:country_pickers/country_pickers.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_erp/models/user.dart' as app_user;
 import 'package:flutter_erp/apps/whatsapp_clone/presentation/bloc/auth/auth_cubit.dart';
@@ -180,7 +180,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
         child: CountryPickerDialog(
           titlePadding: EdgeInsets.all(8.0),
           searchCursorColor: Colors.black,
-          searchInputDecoration: InputDecoration(hintText: "Search"),
           isSearchable: true,
           title: Text("Select your phone code"),
           onValuePicked: (Country country) {

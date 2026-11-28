@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/registration_login/screen/home_screen.dart';
 import 'package:flutter_erp/apps/registration_login/screen/login_screen.dart';
 import 'package:flutter_erp/apps/registration_login/screen/registration_screen.dart';

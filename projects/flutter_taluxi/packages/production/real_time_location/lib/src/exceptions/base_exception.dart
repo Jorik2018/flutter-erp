@@ -5,7 +5,7 @@ abstract class BaseException<Type> implements Exception {
   final String message;
   final Type exceptionType;
 
-  const BaseException({@required this.exceptionType, @required this.message});
+  const BaseException({required this.exceptionType, required this.message});
 
   @override
   String toString() =>

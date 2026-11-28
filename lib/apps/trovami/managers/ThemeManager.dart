@@ -2,7 +2,7 @@ import 'dart:collection';
 
 import 'dart:ui';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const String COLOR_PRIMARY = "ColorPrimary";
 const String COLOR_SECONDARY = "ColorSecondary";

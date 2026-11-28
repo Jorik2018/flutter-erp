@@ -4,7 +4,7 @@ Add default value in constructor calling.
         this.myController,
         this.myMargin = const EdgeInsets.all(0),
         })
-Use @required if some member is must be require.
+Use required if some member is must be require.
 Never user hardcoded width/height unless widgets has his own width or height.
 Stop passing context in your widgets.
 Use trailing comma.

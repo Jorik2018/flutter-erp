@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class LoginState extends Equatable {
   const LoginState();
@@ -18,7 +18,7 @@ class LoadingLoginState extends LoginState {
 class ErrorLoginState extends LoginState {
   final errorMsg;
 
-  ErrorLoginState({@required this.errorMsg});
+  ErrorLoginState({required this.errorMsg});
 
   @override
   List<Object> get props => [errorMsg];

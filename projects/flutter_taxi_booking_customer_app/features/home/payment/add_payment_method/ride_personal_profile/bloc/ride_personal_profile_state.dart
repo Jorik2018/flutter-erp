@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class RidePersonalProfileState extends Equatable {
   const RidePersonalProfileState();
@@ -18,7 +18,7 @@ class LoadingState extends RidePersonalProfileState {
 class ErrorState extends RidePersonalProfileState {
   final errorMsg;
 
-  ErrorState({@required this.errorMsg});
+  ErrorState({required this.errorMsg});
 
   @override
   List<Object> get props => [errorMsg];

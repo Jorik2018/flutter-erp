@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:real_time_location/real_time_location.dart';
@@ -12,7 +12,7 @@ typedef PageBuilder = Widget Function();
 class App extends StatelessWidget {
   final PageBuilder buildHomePage;
   final PageBuilder buildWelcomePage;
-  App({@required this.buildHomePage, @required this.buildWelcomePage});
+  App({required this.buildHomePage, required this.buildWelcomePage});
 
   @override
   Widget build(BuildContext context) {

@@ -1,5 +1,5 @@
 import 'package:carousel_slider/carousel_options.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/fu_uber/core/Enums/Enums.dart';
 
 class CurrentRideCreationModel extends ChangeNotifier {

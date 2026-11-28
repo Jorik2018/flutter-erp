@@ -1,11 +1,9 @@
 import 'dart:io';
-import 'package:flutter/material.dart';
-import 'package:flutter_erp/apps/wonders/common_libs.dart';
+import 'package:flutter_erp/apps/wonders/common_libs.dart' hide showDialog;
+import 'package:material_ui/material_ui.dart';
+import 'package:material_ui/material_ui.dart' as mui;
 import 'dart:convert';
-import 'package:image_cropper/image_cropper.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter_image_compress/flutter_image_compress.dart';
 import 'package:image_size_getter/image_size_getter.dart';
 import 'package:image_size_getter/file_input.dart';
 import 'package:flutter_erp/apps/wonders/logic/common/http_client.dart';
@@ -166,13 +164,12 @@ class Homepage extends State<Home> {
                         style: TextStyle(
                           fontSize: 20,
                           fontWeight: FontWeight.w500,
-                          color: Colors.red,
                         ),
                       ),
                     ),
                   ),
                   Container(
-                    child: InkWell(
+                    child: mui.InkWell(
                       child: ClipRRect(
                         borderRadius: BorderRadius.circular(200),
                         child: Column(
@@ -193,14 +190,14 @@ class Homepage extends State<Home> {
                         return showDialog(
                           context: context,
                           builder: (BuildContext context) {
-                            return CupertinoAlertDialog(
+                            return mui.AlertDialog(
                               title: Text(
                                 'Choose an option',
                                 style: TextStyle(fontSize: 20),
                               ),
                               content: Text('Camera or Gallery'),
                               actions: [
-                                TextButton(
+                                mui.TextButton(
                                   onPressed: () async {
                                     onImageButtonPressed(
                                       ImageSource.camera,
@@ -209,9 +206,9 @@ class Homepage extends State<Home> {
                                     // await _pickImage(ImageSource.camera);
                                     Navigator.pop(context);
                                   },
-                                  child: Icon(Icons.photo_camera, size: 22),
+                                  child: Icon(mui.Icons.photo_camera, size: 22),
                                 ),
-                                TextButton(
+                                mui.TextButton(
                                   onPressed: () async {
                                     onImageButtonPressed(
                                       ImageSource.gallery,
@@ -220,7 +217,7 @@ class Homepage extends State<Home> {
                                     // await _pickImage(ImageSource.gallery);
                                     Navigator.pop(context);
                                   },
-                                  child: Icon(Icons.image, size: 22),
+                                  child: Icon(mui.Icons.image, size: 22),
                                 ),
                               ],
                             );
@@ -257,11 +254,11 @@ class Homepage extends State<Home> {
                       Container(
                         width: 100,
                         margin: EdgeInsets.only(left: 10, top: 20, bottom: 20),
-                        child: ElevatedButton(
+                        child: mui.ElevatedButton(
                           child: Text('Clear', style: TextStyle(fontSize: 20)),
-                          style: ElevatedButton.styleFrom(
+                          style: mui.ElevatedButton.styleFrom(
                             elevation: 3,
-                            shadowColor: Colors.blueAccent,
+                            shadowColor: mui.Colors.blueAccent,
                           ),
                           onPressed: () {
                             setState(() {
@@ -276,11 +273,11 @@ class Homepage extends State<Home> {
                       Container(
                         width: 100,
                         margin: EdgeInsets.only(left: 10, top: 20, bottom: 20),
-                        child: ElevatedButton(
+                        child: mui.ElevatedButton(
                           child: Text('Upload', style: TextStyle(fontSize: 20)),
-                          style: ElevatedButton.styleFrom(
+                          style: mui.ElevatedButton.styleFrom(
                             elevation: 3,
-                            shadowColor: Colors.blueAccent,
+                            shadowColor: mui.Colors.blueAccent,
                           ),
                           onPressed: () async {
                             await sendImage();
@@ -290,14 +287,14 @@ class Homepage extends State<Home> {
                       Container(
                         width: 110,
                         margin: EdgeInsets.only(left: 10, top: 20, bottom: 20),
-                        child: ElevatedButton(
+                        child: mui.ElevatedButton(
                           child: Text(
                             'Compress',
                             style: TextStyle(fontSize: 20),
                           ),
-                          style: ElevatedButton.styleFrom(
+                          style: mui.ElevatedButton.styleFrom(
                             elevation: 3,
-                            shadowColor: Colors.blueAccent,
+                            shadowColor: mui.Colors.blueAccent,
                           ),
                           onPressed: () async {
                             await compressAndGetFile();

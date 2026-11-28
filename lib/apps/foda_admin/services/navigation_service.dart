@@ -1,6 +1,6 @@
 // ignore_for_file: invalid_use_of_visible_for_testing_member, invalid_use_of_protected_member, avoid_web_libraries_in_flutter
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/foda_admin/screens/authentication/authentication_view.dart';
 import 'package:flutter_erp/apps/foda_admin/screens/dashboard/pages/customers/customers_page.dart';
 import 'package:flutter_erp/apps/foda_admin/screens/dashboard/pages/feedbacks/feedbacks_page.dart';

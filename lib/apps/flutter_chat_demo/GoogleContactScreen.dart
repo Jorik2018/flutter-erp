@@ -6,7 +6,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_chat_demo/chat.dart';
 import 'package:flutter_erp/apps/flutter_chat_demo/settings.dart';
 import 'package:flutter_erp/states/auth_state.dart';

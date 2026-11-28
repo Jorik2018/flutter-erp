@@ -5,7 +5,7 @@ import 'package:flutter_erp/apps/e_commerce/screens/details/components/colors-an
 import 'package:flutter_erp/apps/e_commerce/screens/details/components/counter-with-fav-btn.dart';
 import 'package:flutter_erp/apps/e_commerce/screens/details/components/description.dart';
 import 'package:flutter_erp/apps/e_commerce/screens/details/components/product-title-with-image.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Body extends StatelessWidget {
   final Product product;

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_movie_ticket_booking_app/common/color_constants.dart';
 import 'package:flutter_erp/apps/flutter_movie_ticket_booking_app/model/movie_data.dart';
 import 'package:flutter_erp/apps/flutter_movie_ticket_booking_app/screens/booking_screen.dart';

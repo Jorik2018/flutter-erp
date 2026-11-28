@@ -10,7 +10,7 @@ import 'package:face_net_authentication/services/ml_service.dart';
 import 'package:face_net_authentication/services/face_detector_service.dart';
 import 'package:camera/camera.dart';
 import 'package:google_ml_kit/google_ml_kit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /*
 Title:SignUpScreen
@@ -24,7 +24,7 @@ class SignUpScreen extends StatefulWidget {
 
   const SignUpScreen({
     Key key,
-    @required this.cameraDescription,
+    required this.cameraDescription,
   }) : super(key: key);
 
   @override

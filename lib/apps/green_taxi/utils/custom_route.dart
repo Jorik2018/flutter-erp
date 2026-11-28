@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CustomRoute<T> extends MaterialPageRoute<T> {
   CustomRoute({required WidgetBuilder builder, required RouteSettings settings})

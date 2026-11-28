@@ -1,6 +1,6 @@
 
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:table_rsv/presentation/widgets/common/commons.dart';
 import 'package:table_rsv/presentation/widgets/common/divider_hor_widget.dart';
 import 'package:table_rsv/presentation/widgets/main_center_data/floor_details_pages/widgets/floor_details_widget.dart';

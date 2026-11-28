@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 import 'package:flutter_taxi_booking_customer_app/common/viiticons_icons.dart';
@@ -13,10 +13,10 @@ class CreditCardWidget extends StatelessWidget {
 
   CreditCardWidget({
     Key key,
-    @required this.cardType,
-    @required this.cardNumber,
-    @required this.cardExpireDate,
-    @required this.myOnDeleteTap,
+    required this.cardType,
+    required this.cardNumber,
+    required this.cardExpireDate,
+    required this.myOnDeleteTap,
   }) : super(key: key);
 
   @override

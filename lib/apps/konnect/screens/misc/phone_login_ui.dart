@@ -1,9 +1,6 @@
-import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:intl_phone_number_input/intl_phone_number_input.dart';
-import 'package:flutter_erp/apps/konnect/managers/email_signin_manager.dart';
-import 'package:flutter_erp/apps/konnect/models/email_sign_in_model.dart';
 import 'package:flutter_erp/apps/konnect/models/phone_auth_model.dart';
 import 'package:flutter_erp/apps/konnect/widgets/platform_alert_dialog.dart';
 import '../../utils/colors.dart';
@@ -120,29 +117,10 @@ class _PhoneLOginUIState extends State<PhoneLoginUI> {
         ),
         onInputChanged: (PhoneNumber number) {
           final phone = number.phoneNumber;
-
           if (phone != null) {
             model.updatePhone(phone);
           }
         },
-        inputDecoration: InputDecoration(
-          enabledBorder: OutlineInputBorder(
-            borderSide: BorderSide(color: Colors.grey.shade900),
-            borderRadius: const BorderRadius.all(Radius.circular(5.0)),
-          ),
-          focusedBorder: const OutlineInputBorder(
-            borderSide: BorderSide(color: kColorPrimary),
-            borderRadius: BorderRadius.all(Radius.circular(5.0)),
-          ),
-          errorBorder: const OutlineInputBorder(
-            borderSide: BorderSide(color: Colors.red),
-            borderRadius: BorderRadius.all(Radius.circular(5.0)),
-          ),
-          focusedErrorBorder: const OutlineInputBorder(
-            borderSide: BorderSide(color: Colors.red),
-            borderRadius: BorderRadius.all(Radius.circular(5.0)),
-          ),
-        ),
       ),
     );
   }

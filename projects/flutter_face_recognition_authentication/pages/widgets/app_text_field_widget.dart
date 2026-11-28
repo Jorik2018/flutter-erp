@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppTextField extends StatelessWidget {
   final String labelText;
@@ -8,8 +8,8 @@ class AppTextField extends StatelessWidget {
   final bool isPassword;
   AppTextField({
     Key key,
-    @required this.labelText,
-    @required this.controller,
+    required this.labelText,
+    required this.controller,
     this.keyboardType = TextInputType.text,
     this.autofocus = false,
     this.isPassword = false,

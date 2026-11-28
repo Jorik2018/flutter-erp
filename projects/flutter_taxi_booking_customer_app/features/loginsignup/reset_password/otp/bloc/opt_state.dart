@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class OptState extends Equatable {
   const OptState();
@@ -23,7 +23,7 @@ class GotoResetPassState extends OptState {
 class ErrorState extends OptState {
   final errorMsg;
 
-  ErrorState({@required this.errorMsg});
+  ErrorState({required this.errorMsg});
 
   @override
   List<Object> get props => [errorMsg];

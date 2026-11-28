@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_netflix_clone_app/data/json/video_detail_json.dart';
 import 'package:video_player/video_player.dart';
 

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const kPrimaryColor = Color(0xFF275787);
 const kAccentColor = Color(0xFFFFAA00);

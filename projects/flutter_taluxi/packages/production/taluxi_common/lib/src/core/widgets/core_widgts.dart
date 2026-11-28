@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:user_manager/user_manager.dart';
@@ -16,7 +16,7 @@ class OAuthButton extends StatelessWidget {
     Key key,
     this.height = 57.1,
     this.width,
-    @required this.initials,
+    required this.initials,
     this.text,
     this.onClick,
   }) : super(key: key);
@@ -247,7 +247,7 @@ class Trophy extends StatelessWidget {
   final String namePrefix;
   final double spaceBetweenImageAndText;
   const Trophy({
-    @required this.level,
+    required this.level,
     this.active = false,
     this.size = 74,
     this.namePrefix = '',

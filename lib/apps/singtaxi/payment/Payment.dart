@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flip_card_plus/flip_card_plus.dart';
 import 'back_card_view.dart';
 import 'front_card_view.dart';

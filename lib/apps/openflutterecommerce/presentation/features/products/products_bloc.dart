@@ -3,7 +3,7 @@
 // Date: 2020-02-06
 
 import 'package:bloc/bloc.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/category.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/favorite_product.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/product.dart';

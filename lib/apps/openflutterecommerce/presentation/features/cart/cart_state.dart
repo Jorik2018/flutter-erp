@@ -3,7 +3,7 @@
 // Date: 2020-02-06
 
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/cart_item.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/promo.dart';
 

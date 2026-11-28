@@ -2,7 +2,7 @@
 // Author: juan.agu@outlook.com
 // Date: 2020-02-23
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../widgets.dart';
 

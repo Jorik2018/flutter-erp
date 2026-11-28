@@ -88,10 +88,10 @@ class MockDatabaseReference extends Mock implements DatabaseReference {
   }
 
   Map<String, dynamic> _buildNewNodesTree({
-    @required dynamic data,
-    @required List<String> nodesList,
-    @required int nodeIndex,
-    @required value,
+    required dynamic data,
+    required List<String> nodesList,
+    required int nodeIndex,
+    required value,
   }) {
     var nextNodeIndex = nodeIndex + 1;
     if (nodeIndex + 1 < nodesList.length) {
@@ -107,9 +107,9 @@ class MockDatabaseReference extends Mock implements DatabaseReference {
   }
 
   _getNextNodeData({
-    @required dynamic data,
-    @required List<String> nodesList,
-    @required _Int nodeIndex,
+    required dynamic data,
+    required List<String> nodesList,
+    required _Int nodeIndex,
   }) {
     if (nodesList.length <= nodeIndex.value ||
         !(data[nodesList[nodeIndex.value]] is Map)) {

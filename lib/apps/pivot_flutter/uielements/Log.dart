@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Log extends StatelessWidget {
   const Log({super.key, required this.eventName});

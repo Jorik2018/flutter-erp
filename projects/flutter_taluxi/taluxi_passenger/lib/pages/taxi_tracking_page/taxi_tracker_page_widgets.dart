@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:meta/meta.dart';
 import 'package:taluxi_common/taluxi_common.dart';
 
@@ -15,7 +15,7 @@ class CurvedNavigationBar extends StatefulWidget {
 
   CurvedNavigationBar({
     Key key,
-    @required this.items,
+    required this.items,
     this.index = 0,
     this.color = Colors.white,
     this.buttonBackgroundColor,

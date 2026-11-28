@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/netflix_clone/domain/entities/on_boarding_entity.dart';
 import 'package:flutter_erp/apps/netflix_clone/presentation/pages/choose_your_plan_page.dart';
 import 'package:flutter_erp/apps/netflix_clone/presentation/widgets/header_widget.dart';

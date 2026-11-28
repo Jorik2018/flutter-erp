@@ -1,7 +1,7 @@
 import 'package:flutter_erp/apps/covidelivery/misc/palette.dart';
 import 'package:flutter_erp/apps/covidelivery/pages/home.dart';
 import 'package:flutter_erp/apps/covidelivery/states/navigation_state.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 
@@ -22,9 +22,6 @@ class MyApp extends StatelessWidget {
           primaryColor: Colors.white,
           brightness: Brightness.light,
           scaffoldBackgroundColor: Palette.scaffold_background,
-          textTheme: GoogleFonts.googleSansTextTheme(
-            Theme.of(context).textTheme,
-          ),
         ),
         home: Home(),
       ),

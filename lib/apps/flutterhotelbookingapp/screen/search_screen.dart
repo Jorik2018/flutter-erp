@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutterhotelbookingapp/common/widgets/appbar_widget.dart';
 
 class SearchScreen extends StatefulWidget {

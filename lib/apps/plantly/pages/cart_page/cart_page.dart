@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../classes/cart.dart';
 import '../../classes/plants_list.dart';
 import 'cart_item.dart';

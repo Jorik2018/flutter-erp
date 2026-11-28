@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:group_chat_room_responsive/presentation/pages/mobile/mobile_page.dart';
 import 'package:group_chat_room_responsive/presentation/pages/tablet/tablet_page.dart';
 import 'package:group_chat_room_responsive/presentation/pages/web/web_page.dart';

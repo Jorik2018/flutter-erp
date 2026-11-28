@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutterhotelbookingapp/common/components/Section.dart';
 import 'package:flutter_erp/apps/flutterhotelbookingapp/model/deal.dart';
 import 'package:flutter_erp/apps/flutterhotelbookingapp/utils/constants.dart';

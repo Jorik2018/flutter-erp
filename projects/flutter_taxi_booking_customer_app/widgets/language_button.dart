@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
@@ -14,7 +14,7 @@ class LanguageButton extends StatelessWidget {
     Key key,
     this.btnColor = kPrimaryColor,
     this.btnBorderColor = Colors.white,
-    @required this.btnTxt,
+    required this.btnTxt,
     this.btnOnTap,
     this.isShowIcon = false,
   }) : super(key: key);

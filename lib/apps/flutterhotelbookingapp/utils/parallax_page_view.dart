@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutterhotelbookingapp/utils/parallax_sliding_card.dart';
 
 class ParallaxPageView extends StatefulWidget {

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
 
@@ -19,10 +19,10 @@ class NavMenuItem extends StatelessWidget {
 
   const NavMenuItem({
     Key key,
-    @required this.context,
-    @required this.icon,
-    @required this.title,
-    @required this.myOnTap,
+    required this.context,
+    required this.icon,
+    required this.title,
+    required this.myOnTap,
     this.iconSize = 24,
     this.navDecorationType = NavItemDecorationType.NONE,
   }) : super(key: key);

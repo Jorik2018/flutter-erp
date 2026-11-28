@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_rating_bar/flutter_rating_bar.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 import 'package:flutter_taxi_booking_customer_app/common/viiticons_icons.dart';
@@ -15,10 +15,10 @@ class MyNavDrawer extends StatelessWidget {
 
   MyNavDrawer({
     Key key,
-    @required this.context,
+    required this.context,
     this.myListItems,
-    @required this.onNavItemChange,
-    @required this.onProfileTap,
+    required this.onNavItemChange,
+    required this.onProfileTap,
     this.currentSelectedNavItem = 0,
   }) : super(key: key);
 

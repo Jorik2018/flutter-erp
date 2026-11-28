@@ -5,7 +5,7 @@ import 'package:face_net_authentication/pages/profile_screen.dart';
 import 'package:face_net_authentication/pages/widgets/app_button_widget.dart';
 import 'package:face_net_authentication/services/camera.service.dart';
 import 'package:face_net_authentication/services/ml_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../home_page_screen.dart';
 import 'app_text_field_widget.dart';
 
@@ -24,8 +24,8 @@ class AuthActionButtonWidget extends StatefulWidget {
   AuthActionButtonWidget(
     this._initializeControllerFuture, {
     Key key,
-    @required this.onPressed,
-    @required this.isLogin,
+    required this.onPressed,
+    required this.isLogin,
     this.reload,
   });
 

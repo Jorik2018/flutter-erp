@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_places_autocomplete_text_field/google_places_autocomplete_text_field.dart';
 
 import 'order_page.dart';
@@ -124,11 +124,11 @@ class _CustomSearchScaffoldState extends State<CustomSearchScaffold> {
           autofocus: true,
           minInputLength: 2,
           maxHeight: 300,
-          decoration: const InputDecoration(
+          /*decoration: const InputDecoration(
             hintText: 'Buscar una dirección',
             border: InputBorder.none,
             filled: true,
-          ),
+          ),*/
           onSuggestionClicked: _selectPrediction,
           onPredictionWithCoordinatesReceived:
               _receivePredictionWithCoordinates,

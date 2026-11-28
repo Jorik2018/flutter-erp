@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:taluxi_common/taluxi_common.dart';
 import 'package:user_manager/user_manager.dart';

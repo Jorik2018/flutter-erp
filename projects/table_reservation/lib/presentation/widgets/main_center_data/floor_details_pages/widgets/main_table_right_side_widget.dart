@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:table_rsv/presentation/widgets/main_center_data/floor_details_pages/table_right_widgets/left_side_tables_struct_widget.dart';
 import 'package:table_rsv/presentation/widgets/main_center_data/floor_details_pages/table_right_widgets/right_side_table_struct_widget.dart';
 import 'package:table_rsv/presentation/widgets/main_center_data/floor_details_pages/widgets/table_high_order_controllers.dart';

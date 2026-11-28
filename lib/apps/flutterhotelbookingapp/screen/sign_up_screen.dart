@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutterhotelbookingapp/common/animation/scale_route.dart';
 import 'package:flutter_erp/apps/flutterhotelbookingapp/screen/sign_in_screen.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';

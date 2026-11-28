@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_inventary/views/IncomeDetailsPage/components/data_details.dart';
 
 class IncomeDetailsPage extends StatelessWidget {

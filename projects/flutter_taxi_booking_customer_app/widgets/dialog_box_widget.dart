@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 import 'package:flutter_taxi_booking_customer_app/common/viiticons_icons.dart';
 import 'package:flutter_taxi_booking_customer_app/widgets/flat_button_widget.dart';
@@ -18,12 +18,12 @@ class DialogBoxWidget extends StatelessWidget {
     Key key,
     this.isIconShow = false,
     this.isCloseIconShow = false,
-    @required this.titleText,
-    @required this.descriptionText,
-    @required this.primaryBtnTxt,
-    @required this.secondaryBtnTxt,
-    @required this.onPrimaryTap,
-    @required this.onSecondaryTap,
+    required this.titleText,
+    required this.descriptionText,
+    required this.primaryBtnTxt,
+    required this.secondaryBtnTxt,
+    required this.onPrimaryTap,
+    required this.onSecondaryTap,
     this.myOnCloseTap,
   }) : super(key: key);
 

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/foda_admin/components/app_scaffold.dart';
 
 class CreateCategoryPage extends StatelessWidget {

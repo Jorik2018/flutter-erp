@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/mylms/modules/content.dart';
 import 'package:flutter_erp/apps/mylms/modules/course.dart';
 import 'package:flutter_erp/apps/mylms/screens/my_courses/single_content_view.dart';

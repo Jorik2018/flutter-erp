@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_mates/ui/frienddetails/footer/articles_showcase.dart';
 import 'package:flutter_erp/apps/flutter_mates/ui/frienddetails/footer/portfolio_showcase.dart';
 import 'package:flutter_erp/apps/flutter_mates/ui/frienddetails/footer/skills_showcase.dart';

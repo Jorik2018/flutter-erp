@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TextButtonWidget extends StatelessWidget {
   final Color btnColor;
@@ -9,7 +9,7 @@ class TextButtonWidget extends StatelessWidget {
   TextButtonWidget({
     Key key,
     this.btnColor,
-    @required this.btnTxt,
+    required this.btnTxt,
     this.btnOnTap,
     this.height = 50,
   }) : super(key: key);

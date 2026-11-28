@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/shop_app/size_config.dart';
 
 const kPrimaryColor = Color(0xFFFF7643);

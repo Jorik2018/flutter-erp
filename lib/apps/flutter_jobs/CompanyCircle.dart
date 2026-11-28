@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_jobs/Company.dart';
 import 'package:flutter_erp/apps/flutter_jobs/DetailScreen.dart';
 import 'package:flutter_erp/apps/flutter_jobs/utils/Colors.dart';

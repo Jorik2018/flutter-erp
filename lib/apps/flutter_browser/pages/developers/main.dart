@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_browser/pages/developers/javascript_console.dart';
 import 'package:flutter_erp/apps/flutter_browser/pages/developers/network_info.dart';
 import 'package:flutter_erp/apps/flutter_browser/pages/developers/storage_manager.dart';

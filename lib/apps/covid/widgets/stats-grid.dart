@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StatsGrid extends StatelessWidget {
   const StatsGrid({Key? key}) : super(key: key);

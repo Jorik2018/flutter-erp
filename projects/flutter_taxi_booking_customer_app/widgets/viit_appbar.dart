@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
 
@@ -18,9 +18,9 @@ class ViitAppBar extends StatelessWidget implements PreferredSizeWidget {
   /// which leading icon you want.
   ViitAppBar({
     Key key,
-    @required this.leadingWidget,
-    @required this.titleWidget,
-    @required this.onLeadingPressed,
+    required this.leadingWidget,
+    required this.titleWidget,
+    required this.onLeadingPressed,
     this.isActionWidget = false,
     this.actionWidget,
     this.onActionPressed,

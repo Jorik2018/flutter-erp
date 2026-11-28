@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/product_attribute.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/domain/entities/hashtag/hashtag_entity.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/domain/entities/product/product_category_entity.dart';

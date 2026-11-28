@@ -11,7 +11,7 @@ class LocationStreamer {
       : _realTimeDatabase =
             databaseReference ?? FirebaseDatabase.instance.reference();
 
-  Future<void> removeOnDisconnect({@required city, @required userId}) async {
+  Future<void> removeOnDisconnect({required city, required userId}) async {
     await _realTimeDatabase
         .child('$onlineNode/$city/$userId')
         .onDisconnect()
@@ -19,7 +19,7 @@ class LocationStreamer {
   }
 
   Future<Map<String, double>> getLocation(
-      {@required String city, @required String userUid}) async {
+      {required String city, required String userUid}) async {
     try {
       final coordinates =
           await _realTimeDatabase.child('$onlineNode/$city/$userUid').once();
@@ -39,7 +39,7 @@ class LocationStreamer {
   }
 
   Stream<Map<String, double>> getLocationStream(
-      {@required String city, @required String userUid}) async* {
+      {required String city, required String userUid}) async* {
     try {
       final locationStream =
           _realTimeDatabase.child('$onlineNode/$city/$userUid').onValue;

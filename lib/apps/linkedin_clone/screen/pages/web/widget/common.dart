@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/linkedin_clone/screen/widgets/style/theme.dart';
 
 Widget rowSingleButton({required String name,required String iconImage,required Color color,required bool isHover}) {

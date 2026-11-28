@@ -2,7 +2,7 @@ import 'package:flutter_erp/apps/covidelivery/misc/palette.dart';
 import 'package:flutter_erp/apps/covidelivery/misc/text_size.dart';
 import 'package:flutter_erp/apps/covidelivery/models/grocery_item.dart';
 import 'package:fitted_text_field_container/fitted_text_field_container.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class GroceryPage extends StatefulWidget {
   @override

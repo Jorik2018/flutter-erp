@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'pages/view_video_page/view_video_page.dart';
 import 'pages/feed_page/feed_page.dart';
 

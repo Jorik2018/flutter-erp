@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/tourism_demo/i18n/translations.dart';
 import 'package:flutter_erp/apps/tourism_demo/ui/common/info_message_view.dart';
 import 'package:flutter_erp/apps/tourism_demo/ui/common/loading_view.dart';

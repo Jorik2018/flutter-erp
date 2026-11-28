@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_finance_app_ui/common/color_constants.dart';
 import 'package:flutter_erp/apps/flutter_finance_app_ui/common/constants.dart';
 import 'package:flutter_erp/apps/flutter_finance_app_ui/custom_widgets/card_widget.dart';

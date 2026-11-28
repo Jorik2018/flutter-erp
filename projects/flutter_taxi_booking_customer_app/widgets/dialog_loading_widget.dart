@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
 
@@ -8,7 +8,7 @@ class DialogLoadingWidget extends StatelessWidget {
 
   DialogLoadingWidget({
     Key key,
-    @required this.titleText,
+    required this.titleText,
   }) : super(key: key);
 
   @override

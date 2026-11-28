@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/linkedin_clone/screen/pages/web/body_content.dart';
 import 'package:flutter_erp/apps/linkedin_clone/screen/pages/web/nav_bar_web.dart';
 

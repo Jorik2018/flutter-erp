@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/flutter_netflix_clone_app/data/json/root_app_json.dart';
 import 'package:flutter_erp/apps/flutter_netflix_clone_app/screens/coming_soon_screen.dart';
 import 'package:flutter_erp/apps/flutter_netflix_clone_app/screens/download_screen.dart';

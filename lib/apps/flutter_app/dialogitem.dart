@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DialogItem extends StatelessWidget {
   const DialogItem({ Key? key, this.icon, this.color, this.text, this.onPressed }) : super(key: key);

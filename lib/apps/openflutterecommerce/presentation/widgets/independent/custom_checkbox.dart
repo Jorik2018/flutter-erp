@@ -2,7 +2,7 @@
 // Author: openflutterproject@gmail.com
 // Date: 2020-02-06
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 //TODO: change to statefull widget
 class OpenFlutterCheckbox extends StatelessWidget {

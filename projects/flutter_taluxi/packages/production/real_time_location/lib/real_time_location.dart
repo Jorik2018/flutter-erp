@@ -19,7 +19,7 @@ abstract class RealTimeLocation {
   bool get initialized;
 
   Future<void> initialize({
-    @required String currentUserId,
+    required String currentUserId,
     bool isDriverApp = true,
     ReverseGeocoder reverseGeocoder,
   });
@@ -77,7 +77,7 @@ abstract class DeviceLocationHandler {
 class Coordinates {
   double latitude;
   double longitude;
-  Coordinates({@required this.latitude, @required this.longitude});
+  Coordinates({required this.latitude, required this.longitude});
   Coordinates.fromMap(Map<String, double> map) {
     latitude = map['latitude'];
     longitude = map['longitude'];

@@ -4,8 +4,8 @@ import 'base_exception.dart';
 class RealTimeLocationException
     extends BaseException<RealTimeLocationExceptionType> {
   const RealTimeLocationException(
-      {@required String message,
-      @required RealTimeLocationExceptionType exceptionType})
+      {required String message,
+      required RealTimeLocationExceptionType exceptionType})
       : super(exceptionType: exceptionType, message: message);
 
   const RealTimeLocationException.realTimeLocationUninitialized()

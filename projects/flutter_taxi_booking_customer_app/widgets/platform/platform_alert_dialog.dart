@@ -2,15 +2,15 @@ import 'dart:io';
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/widgets/platform/platform_widget.dart';
 
 class PlatformAlertDialog extends PlatformWidget {
   PlatformAlertDialog({
-    @required this.title,
-    @required this.content,
+    required this.title,
+    required this.content,
     this.cancelText,
-    @required this.confirmText,
+    required this.confirmText,
   }) : assert(title != null),
        assert(content != null),
        assert(confirmText != null);

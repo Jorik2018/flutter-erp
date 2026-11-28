@@ -1,8 +1,8 @@
 import 'package:google_ml_kit/google_ml_kit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FacePainter extends CustomPainter {
-  FacePainter({@required this.imageSize, @required this.face});
+  FacePainter({required this.imageSize, required this.face});
   final Size imageSize;
   double scaleX, scaleY;
   Face face;
@@ -44,9 +44,9 @@ class FacePainter extends CustomPainter {
 }
 
 RRect _scaleRect(
-    {@required Rect rect,
-    @required Size imageSize,
-    @required Size widgetSize,
+    {required Rect rect,
+    required Size imageSize,
+    required Size widgetSize,
     double scaleX,
     double scaleY}) {
   return RRect.fromLTRBR(

@@ -8,7 +8,7 @@ class AudioPlayer {
       : _assetAudioPlayer = assetsAudioPlayer ?? AssetsAudioPlayer.newPlayer();
 
   Future<void> initialize(
-      {@required String fileName, bool loop = false}) async {
+      {required String fileName, bool loop = false}) async {
     await _assetAudioPlayer.open(
       Audio(fileName),
       autoStart: false,

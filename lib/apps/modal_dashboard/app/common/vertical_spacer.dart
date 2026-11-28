@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class VerticalSpacer extends StatelessWidget {
   const VerticalSpacer({Key? key, this.space = 8}) : super(key: key);

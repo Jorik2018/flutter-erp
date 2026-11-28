@@ -2,7 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/animation.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/scheduler.dart' show timeDilation;
 import 'package:flutter/widgets.dart';
 import 'package:vector_math/vector_math.dart' as Vector;
@@ -14,7 +14,7 @@ import 'package:vector_math/vector_math.dart' as Vector;
   final Color color;
   ColorCurveBodyTop({
     Key key,
-    @required this.size,
+    required this.size,
     this.xOffset,
     this.yOffset,
     this.color,
@@ -96,7 +96,7 @@ class ColorCurveBodyBottom extends StatefulWidget {
   final Color color;
   ColorCurveBodyBottom({
     Key key,
-    @required this.size,
+    required this.size,
     this.xOffset,
     this.yOffset,
     this.color,

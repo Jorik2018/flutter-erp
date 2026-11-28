@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 import 'package:flutter_taxi_booking_customer_app/common/viiticons_icons.dart';
 import 'package:flutter_taxi_booking_customer_app/widgets/recent_address_item_list.dart';
@@ -10,9 +10,9 @@ class GoodToSeeYouBottomSheet extends StatefulWidget {
   final Function(int) myOnLocationSelection;
 
   GoodToSeeYouBottomSheet({
-    @required this.myOnWhereToTap,
-    @required this.myOnScheduleTap,
-    @required this.myOnLocationSelection,
+    required this.myOnWhereToTap,
+    required this.myOnScheduleTap,
+    required this.myOnLocationSelection,
   });
 
   @override

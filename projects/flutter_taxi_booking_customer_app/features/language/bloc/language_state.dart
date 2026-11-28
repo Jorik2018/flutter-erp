@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class LanguageState extends Equatable {
   const LanguageState();
@@ -23,7 +23,7 @@ class LoadingLanState extends LanguageState {
 class ErrorState extends LanguageState {
   final errorMsg;
 
-  ErrorState({@required this.errorMsg});
+  ErrorState({required this.errorMsg});
 
   @override
   List<Object> get props => [errorMsg];

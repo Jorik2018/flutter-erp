@@ -1,6 +1,6 @@
 
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:group_chat_room_responsive/presentation/pages/mobile/single_chat_page_mobile.dart';
 import 'package:group_chat_room_responsive/presentation/pages/tablet/single_chat_page_tablet.dart';
 import 'package:group_chat_room_responsive/presentation/pages/web/single_chat_page_web.dart';

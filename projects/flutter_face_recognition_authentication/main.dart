@@ -1,6 +1,6 @@
 import 'package:face_net_authentication/locator_screen.dart';
 import 'package:face_net_authentication/pages/home_page_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /*
 Title:Entry Point of a Application

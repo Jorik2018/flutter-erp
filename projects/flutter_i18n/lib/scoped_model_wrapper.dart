@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:i18n_playground/main.dart';
 import 'package:scoped_model/scoped_model.dart';
 

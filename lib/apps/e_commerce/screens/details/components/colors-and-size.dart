@@ -1,6 +1,6 @@
 import 'package:flutter_erp/apps/e_commerce/constants.dart';
 import 'package:flutter_erp/apps/e_commerce/models/product.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ColorAndSize extends StatelessWidget {
   final Product product;

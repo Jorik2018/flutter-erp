@@ -27,8 +27,8 @@ abstract class NotificationHandler {
   ///
   /// May throw a [NotificationException] if the send fail
   Future<void> sendPushNotification({
-    @required String recipientId,
-    @required Notification notification,
+    required String recipientId,
+    required Notification notification,
   });
 
   /// Sends a [data] only notification (silent notification) to the user whose
@@ -36,8 +36,8 @@ abstract class NotificationHandler {
   ///
   /// May throw a [NotificationException] if the send fail
   Future<void> sendSilentNotification({
-    @required String recipientId,
-    @required Map<String, dynamic> data,
+    required String recipientId,
+    required Map<String, dynamic> data,
   });
 
   /// Sends a incoming call notification to the user whose id is [recipientId].
@@ -63,8 +63,8 @@ class Notification {
   Map<String, dynamic> additionalData;
 
   Notification({
-    @required this.title,
-    @required this.body,
+    required this.title,
+    required this.body,
     this.subTitle,
     this.actionButtons,
     this.additionalData,
@@ -99,9 +99,9 @@ class NotificationActionButton {
   final String iconFilenameOrUrl;
 
   const NotificationActionButton({
-    @required this.id,
-    @required this.text,
-    @required this.iconFilenameOrUrl,
+    required this.id,
+    required this.text,
+    required this.iconFilenameOrUrl,
   });
 
   NotificationActionButton.fromMap(Map<String, String> buttonMap)

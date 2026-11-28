@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:camera/camera.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/video_watermark/controllers/VideoProvider.dart';
 import 'package:flutter_erp/apps/video_watermark/models/VideoModel.dart';
 import 'package:flutter_erp/apps/video_watermark/views/CameraPage.dart';

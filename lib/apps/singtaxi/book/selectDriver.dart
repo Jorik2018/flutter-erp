@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'multi_select_dialog.dart';
 
 class UsingDialog extends StatefulWidget {

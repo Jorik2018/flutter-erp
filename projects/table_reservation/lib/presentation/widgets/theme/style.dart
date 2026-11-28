@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 final colorWhite = Color.fromRGBO(255, 255, 255, 1);
 final leftSideBarItemColor = Color.fromRGBO(245, 247, 255, 1);

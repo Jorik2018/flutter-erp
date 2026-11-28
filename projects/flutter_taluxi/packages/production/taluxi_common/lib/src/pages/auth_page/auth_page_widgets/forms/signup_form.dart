@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../../../core/widgets/core_widgts.dart';
 import 'package:user_manager/user_manager.dart';
@@ -10,7 +10,7 @@ import 'commons_form_widgets.dart';
 
 class SignUpForm extends StatefulWidget {
   final void Function() onLoginRequest;
-  SignUpForm({@required this.onLoginRequest});
+  SignUpForm({required this.onLoginRequest});
 
   @override
   _SignUpFormState createState() => _SignUpFormState();

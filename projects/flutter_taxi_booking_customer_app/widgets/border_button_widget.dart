@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
 
@@ -8,8 +8,8 @@ class BorderButtonWidget extends StatelessWidget {
 
   const BorderButtonWidget({
     Key key,
-    @required this.text,
-    @required this.myOnTap,
+    required this.text,
+    required this.myOnTap,
   }) : super(key: key);
 
   @override

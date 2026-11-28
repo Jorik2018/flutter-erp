@@ -1,6 +1,6 @@
 
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:table_rsv/presentation/widgets/main_center_data/main_center_data_widget.dart';
 
 class ContentPage extends StatelessWidget {

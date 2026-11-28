@@ -18,7 +18,6 @@ class TimelineSection extends StatelessWidget {
     return Semantics(
       label: $strings.timelineSemanticDate(StringUtils.formatYr(data.endYr), StringUtils.formatYr(data.endYr)),
       child: IgnorePointer(
-        ignoringSemantics: false,
         child: Container(
           alignment: Alignment(0, -1 + fraction * 2),
           padding: EdgeInsets.all($styles.insets.xs),

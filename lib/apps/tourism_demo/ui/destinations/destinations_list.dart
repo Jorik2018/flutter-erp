@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/tourism_demo/models/destination.dart';
 import 'package:flutter_erp/apps/tourism_demo/redux/app/app_state.dart';
 import 'package:flutter_erp/apps/tourism_demo/redux/destination_info/destination_info_actions.dart';

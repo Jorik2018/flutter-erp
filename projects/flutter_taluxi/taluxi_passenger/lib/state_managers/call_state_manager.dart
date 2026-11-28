@@ -20,8 +20,8 @@ class CallStateManager {
 
   CallStateManager({
     VoIPProvider voIPProvider,
-    @required List<Map<String, dynamic>> callRecipients,
-    @required String currenUserId,
+    required List<Map<String, dynamic>> callRecipients,
+    required String currenUserId,
   })  : _voIPPrivider = voIPProvider ?? VoIPProvider.instance,
         _callRecipients = callRecipients,
         _makingCallAudioPlayer = AudioPlayer(),

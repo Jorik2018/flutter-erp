@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/src/foundation/diagnostics.dart';
 import 'video_infos_card.dart';
 import 'comments_card.dart';

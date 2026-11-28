@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_redux/flutter_redux.dart';
 import 'package:flutter_erp/apps/tourism_demo/i18n/translations.dart';
 import 'package:flutter_erp/apps/tourism_demo/redux/app/app_state.dart';

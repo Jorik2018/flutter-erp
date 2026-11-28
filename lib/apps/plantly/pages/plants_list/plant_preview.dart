@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../classes/plant.dart';
 import '../fullscreen_image_page.dart';
 

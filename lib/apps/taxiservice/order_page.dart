@@ -1,10 +1,8 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'login_page.dart';
 import 'dart:async';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter_erp/apps/taxiservice/helpers/floating_button.dart';
-import 'code_page.dart';
 import 'package:geocoding/geocoding.dart';
 import 'package:google_places_autocomplete_text_field/google_places_autocomplete_text_field.dart'
     hide Location;
@@ -166,11 +164,6 @@ class OrderPageState extends State<OrderPage>
                 GooglePlacesAutoCompleteTextFormField(
                   config: _placesConfig,
                   textEditingController: searchController,
-                  decoration: const InputDecoration(
-                    hintText: 'Introduce una dirección',
-                    prefixIcon: Icon(Icons.search),
-                    border: OutlineInputBorder(),
-                  ),
                   minInputLength: 3,
                   maxLines: 1,
                   onSuggestionClicked: (Prediction prediction) {

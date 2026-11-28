@@ -9,7 +9,7 @@ import 'package:flutter_erp/apps/cryptomarket/bloc/post_state.dart';
 import 'CoinDescription.dart';
 import '../Util/SharedPreferencesHelper.dart';
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../models/GetCoinsAdd.dart';
 
 import 'package:flutter/services.dart';

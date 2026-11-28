@@ -1,6 +1,6 @@
 
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 final Color primaryColor = Color.fromRGBO(33,62,75, 1);
 final Color textColor = Color.fromRGBO(185,134,86, 1);

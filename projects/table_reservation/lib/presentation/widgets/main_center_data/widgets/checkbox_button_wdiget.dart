@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:table_rsv/presentation/widgets/common/commons.dart';
 
 class CheckboxButtonWidget extends StatelessWidget {

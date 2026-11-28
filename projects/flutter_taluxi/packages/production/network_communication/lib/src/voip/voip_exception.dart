@@ -3,7 +3,7 @@ import 'package:meta/meta.dart';
 class VoIPException implements Exception {
   final String message;
   final VoIPExceptionType exceptionType;
-  const VoIPException({@required this.message, @required this.exceptionType});
+  const VoIPException({required this.message, required this.exceptionType});
 
   const VoIPException.microphonePermissionDenied()
       : this(

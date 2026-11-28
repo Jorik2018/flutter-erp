@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const Color primary = Color(0xFFFF3378);
 const Color secondary = Color(0xFFFF2278);

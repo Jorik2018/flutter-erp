@@ -34,9 +34,9 @@ class RealTimeLocationImpl implements RealTimeLocation {
         _locationRepository = LocationRepository();
 
   RealTimeLocationImpl.forTest({
-    @required LocationStreamer locationStreamer,
-    @required DeviceLocationHandler deviceLocationHandler,
-    @required LocationRepository locationRepository,
+    required LocationStreamer locationStreamer,
+    required DeviceLocationHandler deviceLocationHandler,
+    required LocationRepository locationRepository,
   })  : _locationStreamer = locationStreamer,
         _deviceLocationHandler = deviceLocationHandler,
         _locationRepository = locationRepository;
@@ -49,7 +49,7 @@ class RealTimeLocationImpl implements RealTimeLocation {
 
   @override
   Future<void> initialize({
-    @required String currentUserId,
+    required String currentUserId,
     bool isDriverApp = true,
     ReverseGeocoder reverseGeocoder,
   }) async {

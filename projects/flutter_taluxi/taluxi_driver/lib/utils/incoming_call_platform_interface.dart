@@ -14,10 +14,10 @@ class IncomingCallPlatformInterface {
   StateSwitcherCallback toggleMicrophone;
 
   IncomingCallPlatformInterface(
-      {@required this.onCallAccepted,
-      @required this.onCallHangedUp,
-      @required this.toggleSpeaker,
-      @required this.toggleMicrophone}) {
+      {required this.onCallAccepted,
+      required this.onCallHangedUp,
+      required this.toggleSpeaker,
+      required this.toggleMicrophone}) {
     incomingCallChannel.setMethodCallHandler((call) {
       if (call.method == "callRejected") onCallHangedUp();
       return;

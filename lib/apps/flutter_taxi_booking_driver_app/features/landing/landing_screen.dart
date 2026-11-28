@@ -1,7 +1,5 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_erp/apps/flutter_taxi_booking_driver_app/app_translations_delegate.dart';
 import 'package:flutter_erp/apps/flutter_taxi_booking_driver_app/application.dart';
 import 'package:flutter_erp/apps/flutter_taxi_booking_driver_app/common/my_colors.dart';
@@ -48,8 +46,6 @@ class _LandingScreenState extends State<LandingScreen> {
         AppTranslationsDelegate(newLocale: widget.defaultLocale),
         //provides localised strings
         GlobalMaterialLocalizations.delegate,
-        //provides RTL support
-        GlobalWidgetsLocalizations.delegate,
       ],
       supportedLocales: application.supportedLocales(),
     );

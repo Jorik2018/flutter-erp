@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/fu_uber/core/models/google_places/prediction.dart';
 import 'package:flutter_erp/apps/fu_uber/UI/widgets/PredictionItemView.dart';
 

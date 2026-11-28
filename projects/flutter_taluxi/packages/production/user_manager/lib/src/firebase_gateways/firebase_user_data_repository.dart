@@ -36,8 +36,8 @@ class FirebaseUserDataRepository implements UserDataRepository {
 
   @visibleForTesting
   FirebaseUserDataRepository.forTest({
-    @required FirebaseFirestore firestoreDatabase,
-    @required SharedPreferences sharedPreferences,
+    required FirebaseFirestore firestoreDatabase,
+    required SharedPreferences sharedPreferences,
   }) : _firebaseFirestore = firestoreDatabase ?? FirebaseFirestore.instance {
     if (sharedPreferences == null) {
       SharedPreferences.getInstance()
@@ -97,8 +97,8 @@ class FirebaseUserDataRepository implements UserDataRepository {
 
   @override
   Future<void> updateAdditionalData({
-    @required Map<String, dynamic> data,
-    @required String userUid,
+    required Map<String, dynamic> data,
+    required String userUid,
   }) async {
     try {
       await _updateCacheData(data).catchError((_) => null);
@@ -204,7 +204,7 @@ class FirebaseUserDataRepository implements UserDataRepository {
   }
 
   // @override
-  // Future<void> setReview({@required String userId, @required String review}) {
+  // Future<void> setReview({required String userId, required String review}) {
   //   _additionalDataReference.doc('$userId/$reviewsKey').
   // }
 }

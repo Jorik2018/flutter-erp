@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 
@@ -11,9 +11,9 @@ class PayWidget extends StatelessWidget {
   final bool isShowDelIcon;
 
   PayWidget({
-    @required this.payLogo,
-    @required this.payName,
-    @required this.email,
+    required this.payLogo,
+    required this.payName,
+    required this.email,
     this.isShowDelIcon = false,
   });
 

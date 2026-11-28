@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 TextStyle customParagraph =
     TextStyle(fontSize: 14, fontWeight: FontWeight.w500);

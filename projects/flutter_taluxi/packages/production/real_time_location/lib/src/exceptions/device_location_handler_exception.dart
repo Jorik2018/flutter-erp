@@ -4,8 +4,8 @@ import 'base_exception.dart';
 class DeviceLocationHandlerException
     extends BaseException<DeviceLocationHandlerExceptionType> {
   const DeviceLocationHandlerException(
-      {@required String message,
-      @required DeviceLocationHandlerExceptionType exceptionType})
+      {required String message,
+      required DeviceLocationHandlerExceptionType exceptionType})
       : super(
           exceptionType: exceptionType,
           message: message,

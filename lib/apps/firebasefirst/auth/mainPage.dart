@@ -1,6 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_erp/apps/firebasefirst/auth/authPage.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/firebasefirst/pages/homePage.dart';
 
 class MainPage extends StatelessWidget {

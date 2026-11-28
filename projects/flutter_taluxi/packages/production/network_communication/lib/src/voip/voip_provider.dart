@@ -62,12 +62,12 @@ abstract class VoIPProvider {
   /// - [onCallFailed]
   ///   - Will be called if the call failed.
   Future<void> makeCall({
-    @required String callId,
-    @required String recipientId,
-    @required VoidCallback onCallAccepted,
-    @required VoidCallback onCallRejected,
-    @required void Function(CallLeaveReason) onCallLeft,
-    @required void Function(CallFailureReason) onCallFailed,
+    required String callId,
+    required String recipientId,
+    required VoidCallback onCallAccepted,
+    required VoidCallback onCallRejected,
+    required void Function(CallLeaveReason) onCallLeft,
+    required void Function(CallFailureReason) onCallFailed,
     VoidCallback onCallSuccess,
     Duration responseTimeout = const Duration(seconds: 30),
   });
@@ -87,10 +87,10 @@ abstract class VoIPProvider {
   /// - [onFail]
   ///   - Will be called when accepting the call fails
   Future<void> acceptCall({
-    @required String callId,
-    @required void Function(CallLeaveReason) onCallLeft,
-    @required VoidCallback onCallAccepted,
-    @required void Function(CallFailureReason) onFail,
+    required String callId,
+    required void Function(CallLeaveReason) onCallLeft,
+    required VoidCallback onCallAccepted,
+    required void Function(CallFailureReason) onFail,
   });
 
   /// Rejects an incoming call

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:flutter_erp/apps/green_taxi/ui/pages/ride_details_page.dart';
 import 'package:flutter_erp/apps/green_taxi/utils/styles.dart';

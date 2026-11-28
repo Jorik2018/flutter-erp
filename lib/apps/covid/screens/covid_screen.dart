@@ -1,6 +1,6 @@
 import 'package:flutter_erp/apps/covid/screens/home.dart';
 import 'package:flutter_erp/apps/covid/screens/stats.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CovidScreen extends StatefulWidget {
   const CovidScreen({Key? key}) : super(key: key);

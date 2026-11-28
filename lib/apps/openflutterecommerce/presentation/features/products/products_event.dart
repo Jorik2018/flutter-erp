@@ -5,7 +5,7 @@
 import 'dart:collection';
 
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/filter_rules.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/hashtag.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/data/model/product.dart';

@@ -1,6 +1,6 @@
 import 'package:flutter_erp/apps/day16_shopping/Animation/FadeAnimation.dart';
 import 'package:flutter_erp/apps/day16_shopping/Pages/home_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class WelcomePage extends StatefulWidget {
   static String get routeName => '@routes/welcome-page';

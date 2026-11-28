@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class RoundedChatWidget extends StatelessWidget {
   final Color backgroundColor;
@@ -8,10 +8,10 @@ class RoundedChatWidget extends StatelessWidget {
 
   RoundedChatWidget({
     Key key,
-    @required this.backgroundColor,
-    @required this.chatImg,
-    @required this.containerHeight,
-    @required this.containerWidth,
+    required this.backgroundColor,
+    required this.chatImg,
+    required this.containerHeight,
+    required this.containerWidth,
   }) : super(key: key);
 
   @override

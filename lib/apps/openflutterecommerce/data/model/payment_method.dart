@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/domain/entities/checkout/payment_method_entity.dart';
 
 class PaymentMethodModel extends PaymentMethodEntity {

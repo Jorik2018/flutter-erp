@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SocialMediaWidget extends StatelessWidget {
   final String assetPath;
@@ -6,8 +6,8 @@ class SocialMediaWidget extends StatelessWidget {
 
   SocialMediaWidget({
     Key key,
-    @required this.assetPath,
-    @required this.bgColor,
+    required this.assetPath,
+    required this.bgColor,
   }) : super(key: key);
 
   @override

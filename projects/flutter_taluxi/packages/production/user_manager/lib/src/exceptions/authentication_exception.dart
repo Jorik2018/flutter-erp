@@ -4,7 +4,7 @@ class AuthenticationException implements Exception {
   final AuthenticationExceptionType exceptionType;
   final String message;
   const AuthenticationException(
-      {@required this.exceptionType, @required this.message});
+      {required this.exceptionType, required this.message});
 
   const AuthenticationException.unknown()
       : this(

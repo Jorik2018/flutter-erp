@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_rating_bar/flutter_rating_bar.dart';
 import 'package:flutter_taxi_booking_customer_app/common/my_colors.dart';
 import 'package:flutter_taxi_booking_customer_app/widgets/slide_menu_widget.dart';
@@ -67,9 +67,9 @@ class FavouriteDriverWidget extends StatelessWidget {
   final double startVal;
 
   FavouriteDriverWidget({
-    @required this.nameTxt,
-    @required this.assetImagePath,
-    @required this.startVal,
+    required this.nameTxt,
+    required this.assetImagePath,
+    required this.startVal,
     //this.profileImg,
   });
 
@@ -181,10 +181,10 @@ class RoundedChatWidget extends StatelessWidget {
 
   RoundedChatWidget({
     Key key,
-    @required this.backgroundColor,
-    @required this.chatImg,
-    @required this.containerHeight,
-    @required this.containerWidth,
+    required this.backgroundColor,
+    required this.chatImg,
+    required this.containerHeight,
+    required this.containerWidth,
   }) : super(key: key);
 
   @override

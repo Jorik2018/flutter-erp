@@ -16,8 +16,8 @@ class FirebaseUserInterface implements User {
   String _formatedName;
   Map<String, dynamic> _rideCountHistory;
   FirebaseUserInterface({
-    @required this.firebaseUser,
-    @required UserDataRepository userDataRepository,
+    required this.firebaseUser,
+    required UserDataRepository userDataRepository,
   }) {
     _userDataRepository = userDataRepository;
     refreshAdditionalData();
@@ -93,8 +93,8 @@ class FirebaseUserInterface implements User {
   }
 
   void _replaceWithUserFriendlyKey({
-    @required Map<String, dynamic> originalData,
-    @required Map<String, String> keyMatcher,
+    required Map<String, dynamic> originalData,
+    required Map<String, String> keyMatcher,
   }) {
     keyMatcher.forEach((originalKey, userFriendlyKey) {
       if (originalData.containsKey(originalKey)) {

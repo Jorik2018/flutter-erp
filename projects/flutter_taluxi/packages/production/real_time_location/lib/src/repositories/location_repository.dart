@@ -14,9 +14,9 @@ class LocationRepository {
   }
 
   Future<void> putLocation({
-    @required String userId,
-    @required String city,
-    @required Coordinates coordinates,
+    required String userId,
+    required String city,
+    required Coordinates coordinates,
   }) async {
     try {
       await _httpClient.post(
@@ -34,8 +34,8 @@ class LocationRepository {
 
   // ignore: missing_return
   Future<Map<String, dynamic>> getClosestLocation({
-    @required String city,
-    @required Coordinates coordinates,
+    required String city,
+    required Coordinates coordinates,
     double maxDistanceInKm = 2,
     int locationCount = 4,
   }) async {
@@ -53,8 +53,8 @@ class LocationRepository {
   }
 
   Future<void> deleteLocation({
-    @required String userId,
-    @required String city,
+    required String userId,
+    required String city,
   }) async {
     try {
       await _httpClient.delete("/delete", data: {"city": city, "id": userId});

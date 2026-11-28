@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/config/theme.dart';
 import 'package:flutter_erp/apps/openflutterecommerce/presentation/widgets/independent/base_product_list_item.dart';
 

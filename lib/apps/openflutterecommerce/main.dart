@@ -1,8 +1,7 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_translate/flutter_translate.dart';
 
 import 'config/routes.dart';
@@ -129,8 +128,6 @@ class OpenFlutterEcommerceApp extends StatelessWidget {
       child: MaterialApp(
         localizationsDelegates: [
           GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          localizationDelegate,
         ],
         onGenerateRoute: _registerRoutesWithParameters,
         supportedLocales: localizationDelegate.supportedLocales,

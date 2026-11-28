@@ -3,7 +3,7 @@ import 'package:flutter_erp/apps/e_commerce/models/product.dart';
 import 'package:flutter_erp/apps/e_commerce/screens/details/details.dart';
 import 'categories.dart';
 import 'item-card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Body extends StatelessWidget {
   const Body({Key? key}) : super(key: key);

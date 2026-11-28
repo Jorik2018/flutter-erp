@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // TODO : Refactoring
 class CustomSwitch extends StatefulWidget {
@@ -14,14 +14,14 @@ class CustomSwitch extends StatefulWidget {
 
   const CustomSwitch({
     Key key,
-    @required this.value,
-    @required this.onChanged,
+    required this.value,
+    required this.onChanged,
     this.width = 75,
     this.height = 33,
     this.activeColor,
     this.inactiveColor = Colors.grey,
-    @required this.activeText,
-    @required this.inactiveText,
+    required this.activeText,
+    required this.inactiveText,
     // this.activeTextColor = Colors.white70,
     // this.inactiveTextColor = Colors.white70,
   })  : thumbSize = height - 8,

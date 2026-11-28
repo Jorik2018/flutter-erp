@@ -5,7 +5,7 @@ import 'package:flutter_erp/apps/cryptomarket/bloc/post_state.dart';
 import '../models/models.dart';
 import 'MarketCoinDescription.dart';
 import '../Util/SharedPreferencesHelper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:dio/dio.dart';
 
 class MarketCoins extends StatefulWidget {

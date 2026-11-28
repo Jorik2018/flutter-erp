@@ -10,7 +10,7 @@ abstract class UserDataRepository {
 
   /// Updates the user additional [data] such as ride count, trophies...
   Future<void> updateAdditionalData(
-      {@required Map<String, dynamic> data, @required String userUid});
+      {required Map<String, dynamic> data, required String userUid});
 
   /// Initializes the user additionale data .
   Future<void> initAdditionalData(String userUid);
@@ -21,7 +21,7 @@ abstract class UserDataRepository {
 
   Map<String, dynamic> getRideCountHistory();
 
-  // Future<void> setReview({@required String userId, @required String review});
+  // Future<void> setReview({required String userId, required String review});
 
   // static const trophiesNames = {
   //   'A': '7 trajets depuis votre inscription',
@@ -85,7 +85,7 @@ class _TrophyModel {
   final String name;
   final Duration timeLimit;
   const _TrophyModel(
-      {@required this.minRideCount,
-      @required this.timeLimit,
-      @required this.name});
+      {required this.minRideCount,
+      required this.timeLimit,
+      required this.name});
 }

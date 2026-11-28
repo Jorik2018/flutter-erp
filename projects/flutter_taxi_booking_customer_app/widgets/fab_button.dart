@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FABButton extends StatelessWidget {
   final Color bgColor;
@@ -9,9 +9,9 @@ class FABButton extends StatelessWidget {
 
   FABButton({
     Key key,
-    @required this.bgColor,
-    @required this.icon,
-    @required this.onTap,
+    required this.bgColor,
+    required this.icon,
+    required this.onTap,
     this.myHeight = 50,
     this.myWidth = 50,
   }) : super(key: key);

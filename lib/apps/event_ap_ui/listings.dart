@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'models/guest_model.dart';
 import 'widgets/guest_card.dart';
 import 'models/event_model.dart';

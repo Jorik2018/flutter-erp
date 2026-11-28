@@ -1,5 +1,5 @@
 import 'package:carousel_slider/carousel_slider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/fu_uber/core/constants/DemoData.dart';
 import 'package:flutter_erp/apps/fu_uber/core/ProviderModels/CurrentRideCreationModel.dart';
 import 'package:flutter_erp/apps/fu_uber/core/ProviderModels/MapModel.dart';
