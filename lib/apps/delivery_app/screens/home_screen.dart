@@ -12,12 +12,12 @@ import 'package:flutter_svg/flutter_svg.dart';
 
 import '../widgets/categories_card.dart';
 
-class Home extends StatefulWidget {
+class DeliveryHome extends StatefulWidget {
   @override
-  _HomeState createState() => _HomeState();
+  _DeliveryHomeState createState() => _DeliveryHomeState();
 }
 
-class _HomeState extends State<Home> {
+class _DeliveryHomeState extends State<DeliveryHome> {
   List<CategoryModel> categories = [];
   List<PopularProductModel> products = [];
 

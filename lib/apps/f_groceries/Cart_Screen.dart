@@ -21,37 +21,37 @@ class Item {
 class Cart extends State<Cart_screen> {
   List<Item> itemList = <Item>[
     Item(
-      itemImage: 'images/grapes.jpg',
+      itemImage: 'assets/images/grapes.jpg',
       itemName: 'Black Grape',
       itemQun: 'Qty:1',
       itemPrice: '\₹ 100',
     ),
     Item(
-      itemImage: 'images/tomato.jpg',
+      itemImage: 'assets/images/tomato.jpg',
       itemName: 'Tomato',
       itemQun: 'Qty:3',
       itemPrice: '\₹ 112',
     ),
     Item(
-      itemImage: 'images/guava.jpg',
+      itemImage: 'assets/images/guava.jpg',
       itemName: 'Guava',
       itemQun: 'Qty:2',
       itemPrice: '\₹ 105',
     ),
     Item(
-      itemImage: 'images/kiwi.jpg',
+      itemImage: 'assets/images/kiwi.jpg',
       itemName: 'Kiwi',
       itemQun: 'Qty:1',
       itemPrice: '\₹ 90',
     ),
     Item(
-      itemImage: 'images/lemons.jpg',
+      itemImage: 'assets/images/lemons.jpg',
       itemName: 'Lemon',
       itemQun: 'Qty:2',
       itemPrice: '\₹ 70',
     ),
     Item(
-      itemImage: 'images/apple.jpg',
+      itemImage: 'assets/images/apple.jpg',
       itemName: 'Apple',
       itemQun: 'Qty:1',
       itemPrice: '\₹ 50',

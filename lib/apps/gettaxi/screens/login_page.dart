@@ -2,7 +2,6 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_database/firebase_database.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_erp/apps/gettaxi/helpers/brand_colors.dart';
 import 'package:flutter_erp/apps/gettaxi/screens/register_page.dart';
 import 'package:flutter_erp/apps/gettaxi/widgets/progress_dialog.dart';
 import 'package:flutter_erp/apps/gettaxi/widgets/taxi_button.dart';
@@ -19,6 +18,7 @@ class LoginPage extends StatelessWidget {
   var emailController = TextEditingController();
 
   var passwordController = TextEditingController();
+
   final _formKey = GlobalKey<FormState>();
 
   @override

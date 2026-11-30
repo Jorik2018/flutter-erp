@@ -21,8 +21,32 @@ class AppShell extends ConsumerWidget {
               onTap: () => navigate(context, "/"),
             ),
             ListTile(
-              title: const Text("Screen 1"),
-              onTap: () => navigate(context, "/screen1"),
+              title: const Text("Groceries"),
+              onTap: () => navigate(context, "/f-groceries"),
+            ),
+            ListTile(
+              title: const Text("Youtube"),
+              onTap: () => navigate(context, "/youtube"),
+            ),
+            ListTile(
+              title: const Text("Hotel Booking"),
+              onTap: () => navigate(context, "/hotelbooking"),
+            ),
+            ListTile(
+              title: const Text("Delivery"),
+              onTap: () => navigate(context, "/delivery"),
+            ),
+            ListTile(
+              title: const Text("Cryptomarket"),
+              onTap: () => navigate(context, "/cryptomarket"),
+            ),
+            ListTile(
+              title: const Text("Day 16 Shopping"),
+              onTap: () => navigate(context, "/day16-shopping"),
+            ),
+            ListTile(
+              title: const Text("E-Commerce"),
+              onTap: () => navigate(context, "/ecommerce"),
             ),
             ListTile(
               title: const Text("Screen 2"),
@@ -39,6 +63,10 @@ class AppShell extends ConsumerWidget {
             ListTile(
               title: const Text("GetTaxi"),
               onTap: () => navigate(context, "/gettaxi"),
+            ),
+            ListTile(
+              title: const Text("Green Taxi"),
+              onTap: () => navigate(context, "/green-taxi"),
             ),
             ListTile(
               title: const Text("Taxi Onboarding"),
@@ -67,6 +95,10 @@ class AppShell extends ConsumerWidget {
             ListTile(
               title: const Text("Covid"),
               onTap: () => navigate(context, "/covid"),
+            ),
+            ListTile(
+              title: const Text("Covid Delivery"),
+              onTap: () => navigate(context, "/covid-delivery"),
             ),
             ListTile(
               title: const Text("Google Contact"),

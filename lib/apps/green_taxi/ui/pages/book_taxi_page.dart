@@ -29,7 +29,6 @@ class _BookTaxiPageState extends State<BookTaxiPage> {
   LatLng? myLocation;
   Set<Marker> _markers = {};
   String? _mapStyle;
-  BitmapDescriptor? _taxilocation;
   BitmapDescriptor? _mylocation;
   BitmapDescriptor? _mydestination;
   Completer<GoogleMapController> _controller = Completer();
@@ -104,44 +103,43 @@ class _BookTaxiPageState extends State<BookTaxiPage> {
 
   @override
   void initState() {
-    BitmapDescriptor.fromAssetImage(
-      ImageConfiguration(devicePixelRatio: 2.5),
-      'assets/images/taxi.png',
-    ).then((onValue) {
-      _taxilocation = onValue;
-    });
+    super.initState();
+
+    _selectedalvalue = _cards[0];
+    final initialLocation = LatLng(37.382782, 127.1189054);
+    myLocation = initialLocation;
 
     BitmapDescriptor.fromAssetImage(
       ImageConfiguration(devicePixelRatio: 2.5),
       'assets/images/mylocation.png',
     ).then((onValue) {
-      _mylocation = onValue;
+      if (!mounted) return;
+
+      setState(() {
+        _mylocation = onValue;
+        _markers.add(
+          Marker(
+            markerId: MarkerId("my location"),
+            position: initialLocation,
+            icon: onValue,
+            infoWindow: InfoWindow(title: "Pick Up Location"),
+            onTap: () {},
+          ),
+        );
+      });
     });
 
     BitmapDescriptor.fromAssetImage(
       ImageConfiguration(devicePixelRatio: 2.5),
       'assets/images/mydestination.png',
     ).then((onValue) {
-      _mydestination = onValue;
+      if (!mounted) return;
+      setState(() => _mydestination = onValue);
     });
 
     rootBundle.loadString('assets/images/map_style.txt').then((string) {
       _mapStyle = string;
     });
-    super.initState();
-
-    _selectedalvalue = _cards[0];
-
-    myLocation = LatLng(37.382782, 127.1189054);
-    _markers.add(
-      Marker(
-        markerId: MarkerId("my location"),
-        position: LatLng(myLocation!.latitude, myLocation!.longitude),
-        icon: _mylocation!,
-        infoWindow: InfoWindow(title: "Pick Up Location"),
-        onTap: () {},
-      ),
-    );
   }
 
   //   Future<void> getMyLocation() async {

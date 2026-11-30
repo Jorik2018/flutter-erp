@@ -10,16 +10,6 @@ import 'helpers/RoutesHelper.dart';
 import 'signinpage.dart';
 import 'package:firebase_core/firebase_core.dart';
 
-final ThemeData kIOSTheme = ThemeData(
-  //primarySwatch: Colors.blueGrey,
-  //accentColor: Colors.blueGrey,
-);
-
-final ThemeData kDefaultTheme = ThemeData(
-  //primarySwatch: Colors.blueGrey,
-  //accentColor: Colors.blueGrey,
-);
-
 void main() =>
     Firebase.initializeApp(
       options: DefaultFirebaseOptions.currentPlatform,
@@ -31,9 +21,6 @@ void main() =>
             title: Strings.appName,
             debugShowCheckedModeBanner: false,
             home: SignInForm(),
-            theme: defaultTargetPlatform == TargetPlatform.iOS
-                ? kIOSTheme
-                : kDefaultTheme,
             onGenerateRoute: RoutesHelper.provideRoute,
             initialRoute: ROUTE_HOME,
           ),

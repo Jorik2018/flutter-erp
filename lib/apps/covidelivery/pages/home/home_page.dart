@@ -19,6 +19,7 @@ class _HomePageState extends State<HomePage> {
           // horizontal: 32.0,
           vertical: 16.0,
         ),
+        child: SingleChildScrollView(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -34,7 +35,7 @@ class _HomePageState extends State<HomePage> {
                       children: <Widget>[
                         Text.rich(
                           TextSpan(
-                            text: 'Ciao ',
+                            text: 'Hi ',
                             children: [
                               TextSpan(
                                 text: 'Alessandra',
@@ -42,7 +43,7 @@ class _HomePageState extends State<HomePage> {
                                   fontWeight: FontWeight.w700,
                                 ),
                               ),
-                              TextSpan(text: ', ti trovi a'),
+                              TextSpan(text: ', you are in'),
                             ],
                           ),
                         ),
@@ -64,7 +65,7 @@ class _HomePageState extends State<HomePage> {
                       shape: CircleBorder(),
                       clipBehavior: Clip.antiAlias,
                       child: Image.asset(
-                        'res/donna.jpg',
+                        'assets/res/donna.jpg',
                         fit: BoxFit.cover,
                       ),
                     ),
@@ -78,7 +79,7 @@ class _HomePageState extends State<HomePage> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: <Widget>[
                   Text(
-                    '1 corriere disponibile su 3',
+                    '1 of 3 couriers available',
                     style: TextStyle(
                       fontSize: TextSize.text,
                       fontWeight: FontWeight.w700,
@@ -93,18 +94,18 @@ class _HomePageState extends State<HomePage> {
                       children: <Widget>[
                         CorriereTile(
                           name: 'Simone',
-                          stars: '4,6',
+                          stars: '4.6',
                           imgUrl: 'simone.jpeg',
                           price: '5',
                         ),
                         CorriereTile(
                           name: 'Leonardo',
-                          stars: '4,9',
+                          stars: '4.9',
                           imgUrl: 'pizio.jpeg',
                         ),
                         CorriereTile(
                           name: 'Adrian',
-                          stars: '4,3',
+                          stars: '4.3',
                           imgUrl: 'simone.jpeg',
                           price: '5',
                         ),
@@ -121,7 +122,7 @@ class _HomePageState extends State<HomePage> {
                   Align(
                     alignment: Alignment.centerLeft,
                     child: Text(
-                      'Servizi',
+                      'Services',
                       style: TextStyle(
                         fontSize: TextSize.h1,
                         fontWeight: FontWeight.w700,
@@ -133,23 +134,23 @@ class _HomePageState extends State<HomePage> {
                     mainAxisAlignment: MainAxisAlignment.spaceAround,
                     children: <Widget>[
                       ServiceTile(
-                        img: 'res/spesa.png',
+                        img: 'assets/res/spesa.png',
                         imgRadius: 54.0,
                         imgPadding: EdgeInsets.only(right: 4.0),
-                        title: 'Ho bisogno di qualcuno che mi faccia la spesa',
+                        title: 'I need someone to do my grocery shopping',
                       ),
                       ServiceTile(
-                        img: 'res/medicina_2.png',
+                        img: 'assets/res/medicina_2.png',
                         imgPadding: EdgeInsets.only(bottom: 6.0, right: 4.0),
                         title:
-                            'Ho bisogno di qualcuno che mi prenda le medicine',
+                            'I need someone to pick up my medication',
                       ),
                       ServiceTile(
-                        img: 'res/jacky.png',
+                        img: 'assets/res/jacky.png',
                         imgRadius: 42.0,
                         imgPadding: EdgeInsets.only(bottom: 6.0, right: 8.0),
                         title:
-                            'Ho bisogno di qualcuno che mi porti a spasso gli animali',
+                            'I need someone to walk my pets',
                       ),
                     ],
                   ),
@@ -159,7 +160,7 @@ class _HomePageState extends State<HomePage> {
           ],
         ),
       ),
-    );
+    ));
   }
 }
 
@@ -278,7 +279,7 @@ class CorriereTile extends StatelessWidget {
                     shape: CircleBorder(),
                     clipBehavior: Clip.antiAlias,
                     child: Image.asset(
-                      'res/$imgUrl',
+                      'assets/res/$imgUrl',
                       fit: BoxFit.cover,
                     ),
                   ),
@@ -305,7 +306,7 @@ class CorriereTile extends StatelessWidget {
                           vertical: 2.0,
                         ),
                         child: Text(
-                          price != null ? '€ $price A CONSEGNA' : 'GRATUITO',
+                          price != null ? '€$price PER DELIVERY' : 'FREE',
                           style: TextStyle(
                             fontSize: 8.0,
                             color: price != null

@@ -4,14 +4,14 @@ import 'package:flutter_svg/svg.dart';
 
 import '../../constants.dart';
 
-class HomeScreen extends StatefulWidget {
-  const HomeScreen({Key? key}) : super(key: key);
+class ECommerceScreen extends StatefulWidget {
+  const ECommerceScreen({Key? key}) : super(key: key);
 
   @override
-  State<HomeScreen> createState() => _HomeScreenState();
+  State<ECommerceScreen> createState() => _ECommerceScreenState();
 }
 
-class _HomeScreenState extends State<HomeScreen> {
+class _ECommerceScreenState extends State<ECommerceScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

@@ -1,7 +1,6 @@
 import 'package:flutter_erp/apps/covidelivery/misc/palette.dart';
 import 'package:flutter_erp/apps/covidelivery/misc/text_size.dart';
 import 'package:flutter_erp/apps/covidelivery/models/grocery_item.dart';
-import 'package:fitted_text_field_container/fitted_text_field_container.dart';
 import 'package:material_ui/material_ui.dart';
 
 class GroceryPage extends StatefulWidget {
@@ -27,7 +26,7 @@ class _GroceryPageState extends State<GroceryPage> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 Text(
-                  'Ho bisogni di qualcuno che mi faccia la spesa',
+                  'I need someone to do my grocery shopping',
                   style: TextStyle(
                     fontWeight: FontWeight.w700,
                     fontSize: TextSize.h1,
@@ -43,7 +42,7 @@ class _GroceryPageState extends State<GroceryPage> {
                           children: <Widget>[
                             SizedBox(height: 16.0),
                             Text(
-                              'Negozio',
+                              'Store',
                               style: TextStyle(
                                 fontWeight: FontWeight.w700,
                                 fontSize: TextSize.text,
@@ -75,7 +74,7 @@ class _GroceryPageState extends State<GroceryPage> {
                             ),
                             SizedBox(height: 32.0),
                             Text(
-                              'Lista della spesa',
+                              'Shopping list',
                               style: TextStyle(
                                 fontWeight: FontWeight.w700,
                                 fontSize: TextSize.text,
@@ -97,7 +96,7 @@ class _GroceryPageState extends State<GroceryPage> {
                                 title: 'Spaghetti',
                                 brand: 'Barilla',
                                 quantity: '500',
-                                moreInfo: 'Numero 7 sennò numero 4',
+                                moreInfo: 'No. 7, otherwise No. 4',
                               ),
                             ),
                         ]),
@@ -114,7 +113,7 @@ class _GroceryPageState extends State<GroceryPage> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 Text(
-                  'Lista volontari disponibili',
+                  'Available volunteers',
                   style: TextStyle(
                     fontWeight: FontWeight.w700,
                     fontSize: TextSize.h1,
@@ -131,7 +130,7 @@ class _GroceryPageState extends State<GroceryPage> {
                               //   title: 'Spaghetti',
                               //   make: 'Barilla',
                               //   quantity: '500',
-                              //   moreInfo: 'Numero 7 sennò numero 4',
+                              //   moreInfo: 'No. 7, otherwise No. 4',
                               // ),
                               ),
                         ]),
@@ -173,7 +172,7 @@ class _AddGroceryBottomSheetState extends State<AddGroceryBottomSheet> {
             mainAxisSize: MainAxisSize.min,
             children: <Widget>[
               Text(
-                'Voglio',
+                'I need',
                 style: TextStyle(
                   fontSize: TextSize.extra,
                 ),
@@ -184,7 +183,7 @@ class _AddGroceryBottomSheetState extends State<AddGroceryBottomSheet> {
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: <Widget>[
                       Text(
-                        _qtaTxt.text.length > 0 ? _qtaTxt.text : 'quantità',
+                        _qtaTxt.text.length > 0 ? _qtaTxt.text : 'quantity',
                         style: TextStyle(
                           fontWeight: _qtaTxt.text.length > 0
                               ? FontWeight.w700
@@ -197,7 +196,7 @@ class _AddGroceryBottomSheetState extends State<AddGroceryBottomSheet> {
                       ),
                       SizedBox(width: 8.0),
                       Text(
-                        'grammi',
+                        'grams of',
                         style: TextStyle(
                           fontSize: TextSize.extra,
                           color: Palette.primary,
@@ -238,17 +237,11 @@ class _AddGroceryBottomSheetState extends State<AddGroceryBottomSheet> {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: <Widget>[
-                      Text(
-                        'di',
-                        style: TextStyle(
-                          fontSize: TextSize.extra,
-                        ),
-                      ),
                       SizedBox(width: 8.0),
                       Text(
                         _productTxt.text.length > 0
                             ? _productTxt.text
-                            : 'prodotto',
+                            : 'product',
                         style: TextStyle(
                           fontWeight: _productTxt.text.length > 0
                               ? FontWeight.w700
@@ -291,14 +284,14 @@ class _AddGroceryBottomSheetState extends State<AddGroceryBottomSheet> {
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: <Widget>[
                       Text(
-                        'della',
+                        'by',
                         style: TextStyle(
                           fontSize: TextSize.extra,
                         ),
                       ),
                       SizedBox(width: 8.0),
                       Text(
-                        _brandTxt.text.length > 0 ? _brandTxt.text : 'marca',
+                        _brandTxt.text.length > 0 ? _brandTxt.text : 'brand',
                         style: TextStyle(
                           fontWeight: _brandTxt.text.length > 0
                               ? FontWeight.w700
@@ -344,7 +337,7 @@ class _AddGroceryBottomSheetState extends State<AddGroceryBottomSheet> {
                   child: TextField(
                     maxLines: 5,
                     decoration: InputDecoration.collapsed(
-                      hintText: 'Descrizione aggiuntiva',
+                      hintText: 'Additional details',
                     ),
                   ),
                 ),
@@ -369,7 +362,7 @@ class _AddGroceryBottomSheetState extends State<AddGroceryBottomSheet> {
                           vertical: 16.0,
                         ),
                         child: Text(
-                          'CONTINUA',
+                          'CONTINUE',
                           style: TextStyle(
                             color: Colors.white,
                             fontWeight: FontWeight.w700,
@@ -418,7 +411,7 @@ class AddGroceryTile extends StatelessWidget {
                 Icon(Icons.add),
                 SizedBox(width: 16.0),
                 Text(
-                  'Aggiungi un prodotto',
+                  'Add a product',
                   style: TextStyle(
                     fontSize: TextSize.text,
                     fontWeight: FontWeight.w700,
@@ -516,7 +509,7 @@ class VolunteerTile extends StatelessWidget {
               shape: CircleBorder(),
               clipBehavior: Clip.antiAlias,
               child: Image.asset(
-                'res/pizio.jpeg',
+                'assets/res/pizio.jpeg',
                 fit: BoxFit.cover,
               ),
             ),
@@ -536,7 +529,7 @@ class VolunteerTile extends StatelessWidget {
                         ),
                         SizedBox(width: 6.0),
                         Text(
-                          'OCCUPATO',
+                          'BUSY',
                           style: TextStyle(
                             fontSize: 10.0,
                             color: Palette.accent,
@@ -547,7 +540,7 @@ class VolunteerTile extends StatelessWidget {
                     ),
                     VerticalDivider(),
                     Text(
-                      '5€ A CONSEGNA',
+                      '€5 PER DELIVERY',
                       style: TextStyle(
                         fontSize: 10.0,
                         color: Palette.accent,
@@ -574,7 +567,7 @@ class VolunteerTile extends StatelessWidget {
                         ),
                         SizedBox(width: 4.0),
                         Text(
-                          '4,6',
+                          '4.6',
                           style: TextStyle(
                             color: Palette.star,
                           ),
@@ -641,7 +634,7 @@ class ProfileSection extends StatelessWidget {
                     shape: CircleBorder(),
                     clipBehavior: Clip.antiAlias,
                     child: Image.asset(
-                      'res/pizio.jpeg',
+                      'assets/res/pizio.jpeg',
                       fit: BoxFit.cover,
                     ),
                   ),
@@ -677,7 +670,7 @@ class ProfileSection extends StatelessWidget {
                             ),
                             SizedBox(width: 6.0),
                             Text(
-                              'GUARITO',
+                              'RECOVERED',
                               style: TextStyle(
                                 color: Palette.primary,
                                 fontWeight: FontWeight.w700,
@@ -709,7 +702,7 @@ class ProfileSection extends StatelessWidget {
                     ),
                     SizedBox(width: 6.0),
                     Text(
-                      'OCCUPATO',
+                      'BUSY',
                       style: TextStyle(
                         fontSize: 12.0,
                         color: Palette.accent,
@@ -720,7 +713,7 @@ class ProfileSection extends StatelessWidget {
                 ),
                 VerticalDivider(),
                 Text(
-                  '5€ A CONSEGNA',
+                  '€5 PER DELIVERY',
                   style: TextStyle(
                     fontSize: 12.0,
                     color: Palette.accent,
@@ -750,7 +743,7 @@ class ProfileSection extends StatelessWidget {
                     ),
                     SizedBox(width: 4.0),
                     Text(
-                      '4,6',
+                      '4.6',
                       style: TextStyle(
                         fontWeight: FontWeight.w700,
                         color: Palette.star,
@@ -800,7 +793,7 @@ class ProfileSection extends StatelessWidget {
                     vertical: 16.0,
                   ),
                   child: Text(
-                    'SCEGLI ME',
+                    'CHOOSE ME',
                     style: TextStyle(
                       color: Colors.white,
                       fontWeight: FontWeight.w700,
@@ -816,7 +809,7 @@ class ProfileSection extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: <Widget>[
             Text(
-              'Recensioni',
+              'Reviews',
               style: TextStyle(
                 fontWeight: FontWeight.w700,
               ),
@@ -824,7 +817,7 @@ class ProfileSection extends StatelessWidget {
             Row(
               children: <Widget>[
                 Text(
-                  'INVIA',
+                  'SEND',
                   style: TextStyle(
                     fontWeight: FontWeight.w700,
                     color: Palette.primary.withOpacity(0.5),
@@ -851,7 +844,7 @@ class ProfileSection extends StatelessWidget {
             ),
             child: TextField(
               decoration: InputDecoration.collapsed(
-                hintText: 'Lascia anche tu una recensione',
+                hintText: 'Leave a review',
               ),
             ),
           ),
@@ -877,7 +870,7 @@ class ProfileSection extends StatelessWidget {
                 ),
                 SizedBox(height: 4.0),
                 Text(
-                  'Simone è stato molto bravo, onesto e veloce. Il migliore di Usmate Velate. Lo consiglio vivamente. 5 stelle!!',
+                  'Simone was very helpful, honest, and fast. The best in Usmate Velate. I highly recommend him. 5 stars!',
                   style: TextStyle(
                     fontSize: TextSize.h3,
                   ),
@@ -908,7 +901,7 @@ class ProfileSection extends StatelessWidget {
                         SizedBox(width: 8.0),
                         CircleAvatar(
                           radius: 10.0,
-                          backgroundImage: AssetImage('res/pizio.jpeg'),
+                          backgroundImage: AssetImage('assets/res/pizio.jpeg'),
                         ),
                       ],
                     ),
@@ -931,7 +924,7 @@ class ProfileSection extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsets.all(16.0),
               child: Text(
-                'SEGNALA',
+                'REPORT',
                 style: TextStyle(
                   color: Palette.accent,
                 ),
@@ -958,7 +951,7 @@ class PaymentSection extends StatelessWidget {
               shape: CircleBorder(),
               clipBehavior: Clip.antiAlias,
               child: Image.asset(
-                'res/pizio.jpeg',
+                'assets/res/pizio.jpeg',
                 fit: BoxFit.cover,
               ),
             ),
@@ -966,7 +959,7 @@ class PaymentSection extends StatelessWidget {
           SizedBox(height: 24.0),
           Text.rich(
             TextSpan(
-              text: 'Paga ',
+              text: 'Pay ',
               children: [
                 TextSpan(
                   text: 'Pizio Leonardo',
@@ -979,7 +972,7 @@ class PaymentSection extends StatelessWidget {
             style: TextStyle(fontSize: TextSize.h1),
           ),
           Text(
-            '€ 5,00',
+            '€5.00',
             style: TextStyle(
               fontSize: 64.0,
               fontWeight: FontWeight.bold,
@@ -987,7 +980,7 @@ class PaymentSection extends StatelessWidget {
           ),
           SizedBox(height: 64.0),
           Text(
-            'Leonardo accetta solo il pagamento in contanti',
+            'Leonardo only accepts cash payments',
             style: TextStyle(
               // fontSize: 64.0,
               fontSize: TextSize.text,
@@ -1020,7 +1013,7 @@ class PaymentSection extends StatelessWidget {
                   ),
                   SizedBox(width: 16.0),
                   Text(
-                    'In contanti',
+                    'Cash',
                     style: TextStyle(
                       fontSize: TextSize.text,
                       fontWeight: FontWeight.w700,
@@ -1054,7 +1047,7 @@ class PaymentSection extends StatelessWidget {
                             vertical: 16.0,
                           ),
                           child: Text(
-                            'CONTINUA',
+                            'CONTINUE',
                             style: TextStyle(
                               color: Colors.white,
                               fontWeight: FontWeight.w700,

@@ -192,7 +192,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           onPressed: isLoading
                               ? null
                               : () {
-                                  context.push('/forgot-password');
+                                  context.push('/password');
                                 },
                           child: const Text('¿Olvidaste tu contraseña?'),
                         ),

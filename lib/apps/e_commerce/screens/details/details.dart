@@ -16,15 +16,15 @@ class DetailsScreen extends StatelessWidget {
         backgroundColor: product.color,
         elevation: 0,
         leading: IconButton(
-          icon: SvgPicture.asset('icons/back.svg', color: Colors.white,),
+          icon: SvgPicture.asset('assets/icons/back.svg', color: Colors.white,),
           color: Colors.white,
           onPressed: () {
             Navigator.pop(context);
           },
         ),
         actions: [
-          IconButton(onPressed: () {}, icon: SvgPicture.asset('icons/search.svg')),
-          IconButton(onPressed: () {}, icon: SvgPicture.asset('icons/cart.svg')),
+          IconButton(onPressed: () {}, icon: SvgPicture.asset('assets/icons/search.svg')),
+          IconButton(onPressed: () {}, icon: SvgPicture.asset('assets/icons/cart.svg')),
           SizedBox(width: 10,)
         ],
       ),

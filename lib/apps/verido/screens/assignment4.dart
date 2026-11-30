@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_erp/apps/verido/Widgets/Assignment4_AppBar.dart';
 import 'package:flutter_erp/apps/verido/Widgets/CheckBoxListTitle.dart';
 import 'package:flutter_erp/apps/verido/Widgets/Drawer.dart';
-import 'package:flutter_erp/apps/verido/Widgets/Heading.dart';
 
 // 2018-CS-136 Zahid Ali
 
@@ -58,7 +57,7 @@ class _Assignment4 extends State<Assignment4> {
             children: [
               Container(
                 alignment: Alignment.centerLeft,
-                child: Heading(label: "Sort by"),
+                child: Text("Sort by"),
               ),
 
               // Drop Down
@@ -95,7 +94,7 @@ class _Assignment4 extends State<Assignment4> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Heading(label: "Transaction types"),
+                    Text("Transaction types"),
 
                     // Toggle Button
                     Container(
@@ -215,7 +214,7 @@ class _Assignment4 extends State<Assignment4> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Heading(label: "Transaction Health"),
+                    Text("Transaction Health"),
                     Container(
                       margin: const EdgeInsets.only(top: 10),
                       child: Row(

@@ -30,14 +30,14 @@ class home extends State<Home_screen> {
   List list = ['12', '11'];
 
   List<Photo> photos = <Photo>[
-    Photo(assetName: 'images/veg.jpg', title: 'Fruits & Vegetables'),
-    Photo(assetName: 'images/frozen.jpg', title: 'Frozen Veg'),
-    Photo(assetName: 'images/bev.jpg', title: 'Beverages'),
-    Photo(assetName: 'images/brand_f.jpg', title: 'Brannded Food'),
-    Photo(assetName: 'images/be.jpg', title: 'Beauty & Personal Care'),
-    Photo(assetName: 'images/home.jpg', title: 'Home Care & Fashion'),
-    Photo(assetName: 'images/nonveg.jpg', title: 'Non Veg'),
-    Photo(assetName: 'images/eggs.jpg', title: 'Dairy, Bakery & Eggs'),
+    Photo(assetName: 'assets/images/veg.jpg', title: 'Fruits & Vegetables'),
+    Photo(assetName: 'assets/images/frozen.jpg', title: 'Frozen Veg'),
+    Photo(assetName: 'assets/images/bev.jpg', title: 'Beverages'),
+    Photo(assetName: 'assets/images/brand_f.jpg', title: 'Brannded Food'),
+    Photo(assetName: 'assets/images/be.jpg', title: 'Beauty & Personal Care'),
+    Photo(assetName: 'assets/images/home.jpg', title: 'Home Care & Fashion'),
+    Photo(assetName: 'assets/images/nonveg.jpg', title: 'Non Veg'),
+    Photo(assetName: 'assets/images/eggs.jpg', title: 'Dairy, Bakery & Eggs'),
   ];
 
   final List<String> items = ['Balbhadra', 'Maulik', 'Roshi'];
@@ -349,7 +349,7 @@ class home extends State<Home_screen> {
                                   children: <Widget>[
                                     Positioned.fill(
                                       child: Image.asset(
-                                        'images/grthre.jpg',
+                                        'assets/images/grthre.jpg',
                                         fit: BoxFit.cover,
                                       ),
                                     ),
@@ -393,7 +393,7 @@ class home extends State<Home_screen> {
                                   children: <Widget>[
                                     Positioned.fill(
                                       child: Image.asset(
-                                        'images/grtwo.jpg',
+                                        'assets/images/grtwo.jpg',
                                         fit: BoxFit.cover,
                                       ),
                                     ),
@@ -437,7 +437,7 @@ class home extends State<Home_screen> {
                                   children: <Widget>[
                                     Positioned.fill(
                                       child: Image.asset(
-                                        'images/groceries.jpg',
+                                        'assets/images/groceries.jpg',
                                         fit: BoxFit.cover,
                                       ),
                                     ),
@@ -481,7 +481,7 @@ class home extends State<Home_screen> {
                                   children: <Widget>[
                                     Positioned.fill(
                                       child: Image.asset(
-                                        'images/back.jpg',
+                                        'assets/images/back.jpg',
                                         fit: BoxFit.cover,
                                       ),
                                     ),

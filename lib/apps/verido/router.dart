@@ -1,8 +1,7 @@
 import 'dart:ui';
 
-import 'package:flutter_erp/apps/verido/screens/Assignment3.dart';
-import 'package:flutter_erp/apps/verido/screens/AssignmentAPI5.dart';
-import 'package:flutter_erp/apps/verido/screens/assignment4.dart';
+import 'package:flutter_erp/apps/verido/screens/Assignment5.dart';
+import 'package:flutter_erp/apps/verido/screens/Assignment4.dart';
 import 'package:flutter_erp/apps/verido/verido_app.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
@@ -28,7 +27,6 @@ RouteBase buildRouter({required String path}) {
         path: path,
         builder: (_, __) => const MyHomePage(),
         routes: [
-          GoRoute(path: '/assignment3', builder: (_, __) => Assignment3()),
           GoRoute(path: '/assignment4', builder: (_, __) => Assignment4()),
           GoRoute(path: '/assignment5', builder: (_, __) => Assignment5()),
         ],

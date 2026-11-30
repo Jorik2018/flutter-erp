@@ -5,23 +5,19 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_erp/apps/cryptomarket/bloc/post_bloc.dart';
 import 'package:flutter_erp/apps/cryptomarket/bloc/post_event.dart';
 import 'package:flutter_erp/apps/cryptomarket/bloc/post_state.dart';
-
+import 'package:flutter_erp/apps/konnect/widgets/platform_alert_dialog.dart';
 import 'CoinDescription.dart';
 import '../Util/SharedPreferencesHelper.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:material_ui/material_ui.dart';
 import '../models/GetCoinsAdd.dart';
-
-import 'package:flutter/services.dart';
 import 'package:dio/dio.dart';
 import 'package:socket_io_client/socket_io_client.dart' as IO;
-
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
 late FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin;
 
-class Home extends StatefulWidget {
-  const Home({Key? key}) : super(key: key);
+class CryptomarketHome extends StatefulWidget {
+  const CryptomarketHome({Key? key}) : super(key: key);
 
   @override
   State<StatefulWidget> createState() {
@@ -30,7 +26,7 @@ class Home extends StatefulWidget {
   }
 }
 
-class home extends State<Home> {
+class home extends State<CryptomarketHome> {
   List? coins;
 
   final _scrollController = ScrollController();
@@ -46,8 +42,6 @@ class home extends State<Home> {
   late Timer _everySecond;
 
   String? lbl_notification;
-
-  var platform = MethodChannel('crossingthestreams.io/resourceResolver');
 
   final _scrollThreshold = 200.0;
 
@@ -137,22 +131,11 @@ Try correcting the name to an existing named parameter's name, or defining a nam
     String payload,
   ) async {
     // display a dialog with the notification details, tap ok to go to another page
-    await showDialog(
-      context: context,
-      builder: (BuildContext context) => CupertinoAlertDialog(
-        title: Text(title),
-        content: Text(body),
-        actions: [
-          CupertinoDialogAction(
-            isDefaultAction: true,
-            child: Text('Ok'),
-            onPressed: () async {
-              Navigator.of(context, rootNavigator: true).pop();
-            },
-          ),
-        ],
-      ),
-    );
+    await PlatformAlertDialog(
+      title: title,
+      content: body,
+      defaultActionText: 'OK',
+    ).show(context);
   }
 
   getCoinsList() async {

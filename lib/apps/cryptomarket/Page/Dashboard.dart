@@ -41,7 +41,7 @@ class dashbord extends State<Dashboard> {
   }
 
   final List<Widget> pages = [
-    Home(key: PageStorageKey('home')),
+    CryptomarketHome(key: PageStorageKey('home')),
     Markets_Screen(key: PageStorageKey('markets')),
 
     NewsScreen(key: PageStorageKey('news')),

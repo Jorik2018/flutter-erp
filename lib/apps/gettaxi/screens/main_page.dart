@@ -1,11 +1,8 @@
 import 'dart:async';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:geolocator/geolocator.dart';
-import 'package:flutter_erp/apps/gettaxi/styles/styles.dart';
 import 'package:flutter_erp/apps/gettaxi/widgets/brand_divider.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_erp/apps/gettaxi/helpers/brand_colors.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 
 class GetTaxiPage extends StatefulWidget {
@@ -95,19 +92,19 @@ class _GetTaxiPageState extends State<GetTaxiPage> {
               BrandDivider(),
               ListTile(
                 leading: Icon(FontAwesomeIcons.gift.data),
-                title: Text("Passeios Gratuitos", style: kDrawerItemStyle),
+                title: Text("Passeios Gratuitos"),
               ),
               ListTile(
                 leading: Icon(FontAwesomeIcons.creditCard.data),
-                title: Text("Pagamentos", style: kDrawerItemStyle),
+                title: Text("Pagamentos"),
               ),
               ListTile(
                 leading: Icon(FontAwesomeIcons.clockRotateLeft.data),
-                title: Text("Historico do Passeio", style: kDrawerItemStyle),
+                title: Text("Historico do Passeio"),
               ),
               ListTile(
                 leading: Icon(FontAwesomeIcons.supportnow.data),
-                title: Text("Suporte", style: kDrawerItemStyle),
+                title: Text("Suporte"),
               ),
             ],
           ),
@@ -233,8 +230,7 @@ class _GetTaxiPageState extends State<GetTaxiPage> {
                       Row(
                         children: [
                           Icon(
-                            FontAwesomeIcons.house.data,
-                            color: BrandColors.colorDimText,
+                            FontAwesomeIcons.house.data
                           ),
                           SizedBox(width: 12),
                           Column(
@@ -245,8 +241,7 @@ class _GetTaxiPageState extends State<GetTaxiPage> {
                               Text(
                                 "Seu endereço  residencial",
                                 style: TextStyle(
-                                  fontSize: 11,
-                                  color: BrandColors.colorDimText,
+                                  fontSize: 11
                                 ),
                               ),
                             ],
@@ -259,8 +254,7 @@ class _GetTaxiPageState extends State<GetTaxiPage> {
                       Row(
                         children: [
                           Icon(
-                            FontAwesomeIcons.gear.data,
-                            color: BrandColors.colorDimText,
+                            FontAwesomeIcons.gear.data
                           ),
                           SizedBox(width: 12),
                           Column(
@@ -271,8 +265,7 @@ class _GetTaxiPageState extends State<GetTaxiPage> {
                               Text(
                                 "Endereço do seu escritório",
                                 style: TextStyle(
-                                  fontSize: 11,
-                                  color: BrandColors.colorDimText,
+                                  fontSize: 11
                                 ),
                               ),
                             ],

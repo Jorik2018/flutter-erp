@@ -13,48 +13,52 @@ class Body extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Size size = MediaQuery.of(context).size;
-    return SingleChildScrollView(
-      child: SizedBox(
-        height: size.height,
-        child: Column(
-          children: [
-            Stack(
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final availableHeight = constraints.maxHeight;
+
+        return SingleChildScrollView(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(minHeight: availableHeight),
+            child: Stack(
               children: [
                 Container(
-                  margin: EdgeInsets.only(top: size.height * 0.3),
+                  margin: EdgeInsets.only(top: availableHeight * 0.3),
                   width: double.infinity,
-                  height: size.height - size.height * 0.3,
                   padding: EdgeInsets.only(
-                    top: size.height * 0.12,
+                    top: availableHeight * 0.12,
                     left: kDefaultPadding,
-                    right: kDefaultPadding
+                    right: kDefaultPadding,
                   ),
                   decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.only(
                       topLeft: Radius.circular(24),
-                      topRight: Radius.circular(24)
-                    )
+                      topRight: Radius.circular(24),
+                    ),
                   ),
                   child: Column(
+                    mainAxisSize: MainAxisSize.min,
                     children: [
                       ColorAndSize(product: product),
-                      SizedBox(height: 10,),
+                      const SizedBox(height: 10),
                       Description(product: product),
-                      SizedBox(height: 10,),
-                      CounterWithFavBtn(),
-                      SizedBox(height: 10,),
-                      AddToCart(product: product)
+                      const SizedBox(height: 10),
+                      const CounterWithFavBtn(),
+                      const SizedBox(height: 10),
+                      AddToCart(product: product),
                     ],
                   ),
                 ),
-                ProductTitleWithImage(product: product)
+                ProductTitleWithImage(
+                  product: product,
+                  imageHeight: availableHeight * 0.18,
+                ),
               ],
-            )
-          ],
-        ),
-      ),
+            ),
+          ),
+        );
+      },
     );
   }
 }

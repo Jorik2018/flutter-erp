@@ -27,31 +27,31 @@ class item extends State<Item_Screen> {
   bool checkboxValueC = false;
   VoidCallback? _showBottomSheetCallback;
   List<Item> itemList = <Item>[
-    Item(imagename: 'images/apple.jpg', itemname: 'Apple', itmprice: '\$10'),
-    Item(imagename: 'images/tomato.jpg', itemname: 'Tomato', itmprice: '\$15'),
-    Item(imagename: 'images/lemons.jpg', itemname: 'Lemon', itmprice: '\$25'),
+    Item(imagename: 'assets/images/apple.jpg', itemname: 'Apple', itmprice: '\$10'),
+    Item(imagename: 'assets/images/tomato.jpg', itemname: 'Tomato', itmprice: '\$15'),
+    Item(imagename: 'assets/images/lemons.jpg', itemname: 'Lemon', itmprice: '\$25'),
     Item(
-      imagename: 'images/kiwi.jpg',
+      imagename: 'assets/images/kiwi.jpg',
       itemname: 'Kiwi Fruit',
       itmprice: '\$10',
     ),
-    Item(imagename: 'images/guava.jpg', itemname: 'Guava', itmprice: '\$15'),
-    Item(imagename: 'images/grapes.jpg', itemname: 'Grapes', itmprice: '\$25'),
+    Item(imagename: 'assets/images/guava.jpg', itemname: 'Guava', itmprice: '\$15'),
+    Item(imagename: 'assets/images/grapes.jpg', itemname: 'Grapes', itmprice: '\$25'),
     Item(
-      imagename: 'images/pineapple.jpg',
+      imagename: 'assets/images/pineapple.jpg',
       itemname: 'Pineapple',
       itmprice: '\$18',
     ),
-    Item(imagename: 'images/lemons.jpg', itemname: 'Lemon', itmprice: '\$25'),
-    Item(imagename: 'images/tomato.jpg', itemname: 'Tomato', itmprice: '\$15'),
+    Item(imagename: 'assets/images/lemons.jpg', itemname: 'Lemon', itmprice: '\$25'),
+    Item(imagename: 'assets/images/tomato.jpg', itemname: 'Tomato', itmprice: '\$15'),
     Item(
-      imagename: 'images/kiwi.jpg',
+      imagename: 'assets/images/kiwi.jpg',
       itemname: 'Kiwi Fruit',
       itmprice: '\$10',
     ),
-    Item(imagename: 'images/apple.jpg', itemname: 'Apple', itmprice: '\$10'),
-    Item(imagename: 'images/grapes.jpg', itemname: 'Grapes', itmprice: '\$25'),
-    Item(imagename: 'images/grapes.jpg', itemname: 'Grapes', itmprice: '\$25'),
+    Item(imagename: 'assets/images/apple.jpg', itemname: 'Apple', itmprice: '\$10'),
+    Item(imagename: 'assets/images/grapes.jpg', itemname: 'Grapes', itmprice: '\$25'),
+    Item(imagename: 'assets/images/grapes.jpg', itemname: 'Grapes', itmprice: '\$25'),
   ];
   // String toolbarname = 'Fruiys & Vegetables';
   final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();

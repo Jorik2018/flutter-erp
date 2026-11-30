@@ -9,9 +9,6 @@ class GetTaxiApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      theme: ThemeData(fontFamily: 'Brand-Regular', primarySwatch: Colors.blue),
-      debugShowCheckedModeBanner: false,
-
       initialRoute: GetTaxiPage.id,
       routes: {
         RegisterPage.id: (context) => RegisterPage(),

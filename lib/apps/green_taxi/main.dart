@@ -13,40 +13,45 @@ import 'package:flutter_erp/apps/green_taxi/ui/pages/promo_code_page.dart';
 
 import 'package:flutter_erp/apps/green_taxi/ui/pages/otp_page.dart';
 import 'package:flutter_erp/apps/green_taxi/ui/pages/phone_reg_page.dart';
-import 'package:flutter_erp/apps/green_taxi/utils/custom_route.dart';
+import 'package:go_router/go_router.dart';
 
-void main() => runApp(MyApp());
+RouteBase buildRouter({required String path}) {
+  return GoRoute(
+    path: path,
+    builder: (context, state) => const GreenTaxiNavigator(),
+  );
+}
 
-class MyApp extends StatelessWidget {
-  // This widget is the root of your application.
+class GreenTaxiNavigator extends StatelessWidget {
+  const GreenTaxiNavigator({super.key});
+
+  static final Map<String, WidgetBuilder> _routes = {
+    '/': (context) => PhoneRegPage(),
+    PhoneRegPage.routeName: (context) => PhoneRegPage(),
+    OtpPage.routeName: (context) => OtpPage(),
+    BookTaxiPage.routeName: (context) => BookTaxiPage(),
+    TaxiMovementPage.routeName: (context) => TaxiMovementPage(),
+    RideHistoryPage.routeName: (context) => RideHistoryPage(),
+    SettingsPage.routeName: (context) => SettingsPage(),
+    SupportPage.routeName: (context) => SupportPage(),
+    PromoCodePage.routeName: (context) => PromoCodePage(),
+    CreditCardPage.routeName: (context) => CreditCardPage(),
+    AddCreditCardPage.routeName: (context) => AddCreditCardPage(),
+    RateDriverPage.routeName: (context) => RateDriverPage(),
+    RideDetailsPage.routeName: (context) => RideDetailsPage(),
+  };
+
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Green Taxi',
-      theme: ThemeData(
-        // is not restarted.
-        primarySwatch: Colors.green,
-        pageTransitionsTheme: PageTransitionsTheme(
-          builders: {
-            TargetPlatform.iOS: CustomPageTransitionBuilder(),
-            TargetPlatform.android: CustomPageTransitionBuilder(),
-          },
-        ),
-      ),
-      home: PhoneRegPage(),
-      routes: {
-        PhoneRegPage.routeName: (context) => PhoneRegPage(),
-        OtpPage.routeName: (context) => OtpPage(),
-        BookTaxiPage.routeName: (context) => BookTaxiPage(),
-        TaxiMovementPage.routeName: (context) => TaxiMovementPage(),
-        RideHistoryPage.routeName: (context) => RideHistoryPage(),
-        SettingsPage.routeName: (context) => SettingsPage(),
-        SupportPage.routeName: (context) => SupportPage(),
-        PromoCodePage.routeName: (context) => PromoCodePage(),
-        CreditCardPage.routeName: (context) => CreditCardPage(),
-        AddCreditCardPage.routeName: (context) => AddCreditCardPage(),
-        RateDriverPage.routeName: (context) => RateDriverPage(),
-        RideDetailsPage.routeName: (context) => RideDetailsPage(),
+    return Navigator(
+      initialRoute: '/',
+      onGenerateRoute: (settings) {
+        final builder = _routes[settings.name];
+        if (builder == null) {
+          throw FlutterError('Unknown Green Taxi route: ${settings.name}');
+        }
+
+        return MaterialPageRoute<void>(builder: builder, settings: settings);
       },
     );
   }

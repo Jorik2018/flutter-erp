@@ -6,9 +6,11 @@ class ProductTitleWithImage extends StatelessWidget {
   const ProductTitleWithImage({
     Key? key,
     required this.product,
+    required this.imageHeight,
   }) : super(key: key);
 
   final Product product;
+  final double imageHeight;
 
   @override
   Widget build(BuildContext context) {
@@ -23,10 +25,10 @@ class ProductTitleWithImage extends StatelessWidget {
           ),
           Text(
             product.title,
-            style: Theme.of(context)
-                .textTheme
-                .headlineMedium
-                ?.copyWith(color: Colors.white, fontWeight: FontWeight.bold),
+            style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+              color: Colors.white,
+              fontWeight: FontWeight.bold,
+            ),
           ),
           const SizedBox(height: kDefaultPadding),
           Row(
@@ -34,25 +36,34 @@ class ProductTitleWithImage extends StatelessWidget {
               RichText(
                 text: TextSpan(
                   children: [
-                    const TextSpan(text: "Price\n", style: TextStyle(color: Colors.white)),
+                    const TextSpan(
+                      text: "Price\n",
+                      style: TextStyle(color: Colors.white),
+                    ),
                     TextSpan(
                       text: "\$${product.price}",
-                      style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                          color: Colors.white, fontWeight: FontWeight.bold),
+                      style: Theme.of(context).textTheme.headlineMedium
+                          ?.copyWith(
+                        color: Colors.white,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                   ],
                 ),
               ),
               const SizedBox(width: kDefaultPadding),
               Expanded(
-                child: Hero(
-                  tag: "${product.id}",
-                  child: Image.asset(
-                    product.image,
-                    fit: BoxFit.fill,
+                child: SizedBox(
+                  height: imageHeight,
+                  child: Hero(
+                    tag: "${product.id}",
+                    child: Image.asset(
+                      product.image,
+                      fit: BoxFit.contain,
+                    ),
                   ),
                 ),
-              )
+              ),
             ],
           )
         ],

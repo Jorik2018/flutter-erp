@@ -3,12 +3,12 @@ import 'sliver_appbar.dart';
 import '../view_video_page/elevated_card.dart';
 import '../view_video_page/view_video_page.dart';
 
-class FeedPage extends StatefulWidget {
+class YouTubeFeedPage extends StatefulWidget {
   @override
-  _FeedPageState createState() => _FeedPageState();
+  _YouTubeFeedPageState createState() => _YouTubeFeedPageState();
 }
 
-class _FeedPageState extends State<FeedPage> {
+class _YouTubeFeedPageState extends State<YouTubeFeedPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

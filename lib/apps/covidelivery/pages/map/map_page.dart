@@ -88,7 +88,7 @@ Try adding the required argument. */
                                 shape: CircleBorder(),
                                 clipBehavior: Clip.antiAlias,
                                 child: Image.asset(
-                                  'res/simone.jpeg',
+                                  'assets/res/simone.jpeg',
                                   fit: BoxFit.cover,
                                 ),
                               ),
@@ -105,7 +105,7 @@ Try adding the required argument. */
                                       fontWeight: FontWeight.bold,
                                     ),
                                   ),
-                                  Text('sta effettuando la consegna'),
+                                  Text('is making a delivery'),
                                 ],
                               ),
                             ),
@@ -204,7 +204,7 @@ Try adding the required argument. */
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: <Widget>[
                             Text(
-                              'Step 3 di 5',
+                              'Step 3 of 5',
                               style: TextStyle(
                                 color: Palette.primary,
                                 fontSize: TextSize.smol,
@@ -212,7 +212,7 @@ Try adding the required argument. */
                               ),
                             ),
                             Text(
-                              'Spostamento al supermercato',
+                              'On the way to the supermarket',
                               style: TextStyle(
                                 fontSize: TextSize.h2,
                                 fontWeight: FontWeight.bold,
@@ -228,19 +228,19 @@ Try adding the required argument. */
                           children: <Widget>[
                             OtherChat(
                               dateTime: '12:04',
-                              text: 'Non trovo la Coca cola. Va bene la Pepsi?',
+                              text: "I can't find Coca-Cola. Is Pepsi okay?",
                             ),
                             MineChat(
                               dateTime: '12:05',
                               text:
-                                  'No piuttosto prendi la Fanta al gusto di arancia rossa',
+                                  'No, get the blood orange Fanta instead.',
                             ),
                             OtherChat(
                               dateTime: '12:06',
-                              text: 'Certo, nessun problema',
+                              text: 'Sure, no problem.',
                             ),
                             if (msgSent)
-                              MineChat(dateTime: '12:07', text: 'Grazie'),
+                              MineChat(dateTime: '12:07', text: 'Thanks'),
                           ],
                         ),
                       ),
@@ -265,7 +265,7 @@ Try adding the required argument. */
                                 child: TextField(
                                   controller: controller,
                                   decoration: InputDecoration.collapsed(
-                                    hintText: 'Scrivi qualcosa',
+                                    hintText: 'Write a message',
                                   ),
                                 ),
                               ),
@@ -331,7 +331,7 @@ class OtherChat extends StatelessWidget {
               child: Material(
                 shape: CircleBorder(),
                 clipBehavior: Clip.antiAlias,
-                child: Image.asset('res/pizio.jpeg', fit: BoxFit.cover),
+                child: Image.asset('assets/res/pizio.jpeg', fit: BoxFit.cover),
               ),
             ),
             SizedBox(width: 12.0),

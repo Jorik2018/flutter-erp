@@ -29,14 +29,8 @@ class BottomNavBar extends StatelessWidget {
                 enabled: navState.tab == 1,
                 onTap: () => navState.changeTab(1),
                 icon: Icons.map,
-                text: 'Le mie richieste',
-              ),
-              MenuButton(
-                enabled: navState.tab == 2,
-                onTap: () => navState.changeTab(2),
-                icon: Icons.settings,
-                text: 'Impostazioni',
-              ),
+                text: 'My requests',
+              )
             ],
           ),
         ),

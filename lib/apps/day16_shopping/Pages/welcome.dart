@@ -1,16 +1,21 @@
 import 'package:flutter_erp/apps/day16_shopping/Animation/FadeAnimation.dart';
-import 'package:flutter_erp/apps/day16_shopping/Pages/home_page.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 class WelcomePage extends StatefulWidget {
-  static String get routeName => '@routes/welcome-page';
+  const WelcomePage({super.key, required this.homePath});
+
+  final String homePath;
+
+  static const routePath = 'welcome';
+  static const routeName = 'day16-shopping-welcome';
+
   @override
   _WelcomePageState createState() => _WelcomePageState();
 }
 
 class _WelcomePageState extends State<WelcomePage>
     with TickerProviderStateMixin {
-  static String get routeName => '@routes/home-page';
   AnimationController? _scaleController;
 
   bool hide = false;
@@ -36,15 +41,6 @@ class _WelcomePageState extends State<WelcomePage>
           ),
         ),
         child: Container(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.bottomRight,
-              colors: [
-                Colors.black.withOpacity(.9),
-                Colors.black.withOpacity(.4),
-              ],
-            ),
-          ),
           child: Padding(
             padding: const EdgeInsets.all(30.0),
             child: Column(
@@ -76,8 +72,7 @@ class _WelcomePageState extends State<WelcomePage>
                   child: Padding(
                     padding: const EdgeInsets.only(bottom: 20),
                     child: InkWell(
-                      onTap: () =>
-                          Navigator.of(context).pushNamed(HomePage.routeName),
+                      onTap: () => context.go(widget.homePath),
                       child: Container(
                         height: 50,
                         decoration: BoxDecoration(

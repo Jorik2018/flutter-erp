@@ -31,7 +31,7 @@ class ProfilePage extends StatelessWidget {
                       shape: CircleBorder(),
                       clipBehavior: Clip.antiAlias,
                       child: Image.asset(
-                        'res/pizio.jpeg',
+                        'assets/res/pizio.jpeg',
                         fit: BoxFit.cover,
                       ),
                     ),
@@ -67,7 +67,7 @@ class ProfilePage extends StatelessWidget {
                               ),
                               SizedBox(width: 6.0),
                               Text(
-                                'GUARITO',
+                                'RECOVERED',
                                 style: TextStyle(
                                   color: Palette.primary,
                                   fontWeight: FontWeight.w700,
@@ -99,7 +99,7 @@ class ProfilePage extends StatelessWidget {
                       ),
                       SizedBox(width: 6.0),
                       Text(
-                        'OCCUPATO',
+                        'BUSY',
                         style: TextStyle(
                           fontSize: 12.0,
                           color: Palette.accent,
@@ -110,7 +110,7 @@ class ProfilePage extends StatelessWidget {
                   ),
                   VerticalDivider(),
                   Text(
-                    '5€ A CONSEGNA',
+                    '€5 PER DELIVERY',
                     style: TextStyle(
                       fontSize: 12.0,
                       color: Palette.accent,
@@ -140,7 +140,7 @@ class ProfilePage extends StatelessWidget {
                       ),
                       SizedBox(width: 4.0),
                       Text(
-                        '4,6',
+                        '4.6',
                         style: TextStyle(
                           fontWeight: FontWeight.w700,
                           color: Palette.star,
@@ -190,7 +190,7 @@ class ProfilePage extends StatelessWidget {
           //             vertical: 16.0,
           //           ),
           //           child: Text(
-          //             'SECGLI ME',
+          //             'CHOOSE ME',
           //             style: TextStyle(
           //               color: Colors.white,
           //               fontWeight: FontWeight.w700,
@@ -206,7 +206,7 @@ class ProfilePage extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: <Widget>[
               Text(
-                'Recensioni',
+                'Reviews',
                 style: TextStyle(
                   fontWeight: FontWeight.w700,
                 ),
@@ -214,7 +214,7 @@ class ProfilePage extends StatelessWidget {
               Row(
                 children: <Widget>[
                   Text(
-                    'INVIA',
+                    'SEND',
                     style: TextStyle(
                       fontWeight: FontWeight.w700,
                       color: Palette.primary.withOpacity(0.5),
@@ -241,7 +241,7 @@ class ProfilePage extends StatelessWidget {
               ),
               child: TextField(
                 decoration: InputDecoration.collapsed(
-                  hintText: 'Lascia anche tu una recensione',
+                  hintText: 'Leave a review',
                 ),
               ),
             ),
@@ -267,7 +267,7 @@ class ProfilePage extends StatelessWidget {
                   ),
                   SizedBox(height: 4.0),
                   Text(
-                    'Simone è stato molto bravo, onesto e veloce. Il migliore di Usmate Velate. Lo consiglio vivamente. 5 stelle!!',
+                    'Simone was very helpful, honest, and fast. The best in Usmate Velate. I highly recommend him. 5 stars!',
                     style: TextStyle(
                       fontSize: TextSize.h3,
                     ),
@@ -298,7 +298,7 @@ class ProfilePage extends StatelessWidget {
                           SizedBox(width: 8.0),
                           CircleAvatar(
                             radius: 10.0,
-                            backgroundImage: AssetImage('res/pizio.jpeg'),
+                            backgroundImage: AssetImage('assets/res/pizio.jpeg'),
                           ),
                         ],
                       ),
@@ -321,7 +321,7 @@ class ProfilePage extends StatelessWidget {
               child: Padding(
                 padding: const EdgeInsets.all(16.0),
                 child: Text(
-                  'SEGNALA',
+                  'REPORT',
                   style: TextStyle(
                     color: Palette.accent,
                   ),

@@ -153,12 +153,12 @@ class item_details extends State<Item_Details> {
                             Container(
                               child: CarouselSlider(
                                 items: [
-                                  Image.asset('images/apple.jpg', fit: BoxFit.scaleDown),
-                                  Image.asset('images/tomato.jpg', fit: BoxFit.scaleDown),
-                                  Image.asset('images/lemons.jpg', fit: BoxFit.scaleDown),
-                                  Image.asset('images/kiwi.jpg', fit: BoxFit.scaleDown),
-                                  Image.asset('images/guava.jpg', fit: BoxFit.scaleDown),
-                                  Image.asset('images/grapes.jpg', fit: BoxFit.scaleDown),
+                                  Image.asset('assets/images/apple.jpg', fit: BoxFit.scaleDown),
+                                  Image.asset('assets/images/tomato.jpg', fit: BoxFit.scaleDown),
+                                  Image.asset('assets/images/lemons.jpg', fit: BoxFit.scaleDown),
+                                  Image.asset('assets/images/kiwi.jpg', fit: BoxFit.scaleDown),
+                                  Image.asset('assets/images/guava.jpg', fit: BoxFit.scaleDown),
+                                  Image.asset('assets/images/grapes.jpg', fit: BoxFit.scaleDown),
                                 ],
                                 options: CarouselOptions(
                                   height: 250.0,

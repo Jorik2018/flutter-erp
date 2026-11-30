@@ -1,10 +1,7 @@
-import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_database/firebase_database.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_erp/apps/gettaxi/helpers/brand_colors.dart';
 import 'package:flutter_erp/apps/gettaxi/screens/login_page.dart';
 import 'package:flutter_erp/apps/gettaxi/screens/main_page.dart';
 import 'package:flutter_erp/apps/gettaxi/widgets/progress_dialog.dart';

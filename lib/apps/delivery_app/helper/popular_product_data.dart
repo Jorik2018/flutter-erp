@@ -5,6 +5,7 @@ List<PopularProductModel> getProducts() {
   List<PopularProductModel> myProducts = [];
   PopularProductModel productModel;
 
+
   //1
   productModel = PopularProductModel();
   productModel.title = "Classic Pizza";

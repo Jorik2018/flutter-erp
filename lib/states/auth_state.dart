@@ -258,14 +258,17 @@ class AuthController extends AsyncNotifier<app_user.User?> {
     state = const AsyncLoading();
 
     state = await AsyncValue.guard(() async {
-      await _initializeGoogleSignIn();
+      print('Logging out...');
+      //await _initializeGoogleSignIn();
 
       // Cierra la sesión de Google si existe.
-      await _googleSignIn.signOut();
+      //await _googleSignIn.signOut();
 
       // También puedes cerrar aquí la sesión de tu API:
       // await authRepository.logout();
-
+      await SharedPreferences.getInstance().then(
+        (prefs) => prefs.remove(_userKey),
+      );
       return null;
     });
   }
